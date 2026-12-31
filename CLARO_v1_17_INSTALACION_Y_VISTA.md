@@ -38,7 +38,7 @@ del instalador los identifica como recomendaciones; no los declara activos.
 ## Publicar y actualizar instalaciones existentes
 
 1. Descomprimir el ZIP del MiniScript y publicar **el contenido de su carpeta** en
-   la raíz de `main` del repositorio privado `eze1087/N3N3-CLARO-PRO`.
+   la raíz de `main` del repositorio privado `zuri360/N3N3-CLARO-PRO`.
    Conservar todos los archivos operativos, `bin/`, sus `.sha256`, `VERSION` y
    `UPDATE_MANIFEST.sha256`. Publicar el conjunto en un mismo commit, sin editar
    los archivos operativos después de calcular el manifiesto.

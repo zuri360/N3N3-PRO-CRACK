@@ -61,7 +61,7 @@ Ruta RAW principal:
 https://raw.githubusercontent.com/zuri360/N3N3-PRO-CRACK/refs/heads/main/
 ```
 
-> Si tenías una VPS instalada apuntando al repo viejo `eze1087/SSHPLUS`, actualizá una vez el módulo `/bin/attscript` desde el repo nuevo y luego usá `[16] ACTUALIZAR GITHUB`.
+> Si tenías una VPS instalada apuntando al repo viejo `zuri360/SSHPLUS`, actualizá una vez el módulo `/bin/attscript` desde el repo nuevo y luego usá `[16] ACTUALIZAR GITHUB`.
 
 
 ## ✨ Características principales

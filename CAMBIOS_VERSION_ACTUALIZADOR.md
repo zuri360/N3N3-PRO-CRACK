@@ -4,7 +4,7 @@
 - Se mantuvo también la actualización dentro de `MAS OPCIONES` como `[09] ACTUALIZAR GITHUB`.
 - Se reescribió `Modulos/attscript` para actualizar desde la rama configurada de GitHub.
 - El actualizador usa por defecto:
-  - Usuario: `eze1087`
+  - Usuario: `zuri360`
   - Repo: `SSHPLUS`
   - Rama: `main`
 - El menú ahora muestra arriba:
