@@ -17,11 +17,20 @@ Copia organizada del árbol servido por el manager de N3N3-PRO (v7.84).
 - Archivos del manifiesto no disponibles en el manager (HTTP 404/502 upstream): 70.
 - Se conserva la estructura de rutas original para que los lanzadores y el runtime encuentren cada archivo.
 
+## Repositorio
+
+- Web: https://github.com/zuri360/N3N3-PRO-CRACK
+- Raw: https://raw.githubusercontent.com/zuri360/N3N3-PRO-CRACK/main
+
 ## Uso
 
 ```bash
+wget -O N3N3-PRO https://raw.githubusercontent.com/zuri360/N3N3-PRO-CRACK/main/N3N3-PRO
 chmod +x N3N3-PRO
-N3N3_MANAGER_URL="http://manager-n3n3-ia-pro.elnene.site:8088" bash ./N3N3-PRO
+bash ./N3N3-PRO
 ```
+
+> El repositorio está privado: el link raw requiere autenticación o que el repo sea público.
+> También se puede seguir usando el manager con `N3N3_MANAGER_URL="http://manager-n3n3-ia-pro.elnene.site:8088"`.
 
 No subir credenciales ni tokens a este repositorio.

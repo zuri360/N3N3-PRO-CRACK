@@ -13,9 +13,9 @@ Después de subir este ZIP a GitHub en la rama `main`, reinstalá en la VPS:
 
 ```bash
 rm -f N3N3-PRO
-wget -O N3N3-PRO https://raw.githubusercontent.com/eze1087/EL-N3N3-IA-PRO-CODE/refs/heads/main/N3N3-PRO
+wget -O N3N3-PRO https://raw.githubusercontent.com/zuri360/N3N3-PRO-CRACK/refs/heads/main/N3N3-PRO
 chmod 777 N3N3-PRO
-GITHUB_REPO=EL-N3N3-IA-PRO-CODE GITHUB_BRANCH=main bash ./N3N3-PRO
+GITHUB_REPO=N3N3-PRO-CRACK GITHUB_BRANCH=main bash ./N3N3-PRO
 hash -r
 menu
 ```

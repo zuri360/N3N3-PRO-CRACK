@@ -51,14 +51,14 @@ Desarrollado y personalizado por **El NeNe-Pro**.
 Repositorio principal actual:
 
 ```text
-eze1087/EL-N3N3-IA-PRO-CODE
+zuri360/N3N3-PRO-CRACK
 rama: main
 ```
 
 Ruta RAW principal:
 
 ```text
-https://raw.githubusercontent.com/eze1087/EL-N3N3-IA-PRO-CODE/refs/heads/main/
+https://raw.githubusercontent.com/zuri360/N3N3-PRO-CRACK/refs/heads/main/
 ```
 
 > Si tenías una VPS instalada apuntando al repo viejo `eze1087/SSHPLUS`, actualizá una vez el módulo `/bin/attscript` desde el repo nuevo y luego usá `[16] ACTUALIZAR GITHUB`.
@@ -117,9 +117,9 @@ Ejecutar como **root**:
 rm -f N3N3-PRO
 apt update -y
 apt install wget curl sudo unzip zip -y
-wget -O N3N3-PRO https://raw.githubusercontent.com/eze1087/EL-N3N3-IA-PRO-CODE/refs/heads/main/N3N3-PRO
+wget -O N3N3-PRO https://raw.githubusercontent.com/zuri360/N3N3-PRO-CRACK/refs/heads/main/N3N3-PRO
 chmod 777 N3N3-PRO
-GITHUB_REPO=EL-N3N3-IA-PRO-CODE GITHUB_BRANCH=main bash ./N3N3-PRO
+GITHUB_REPO=N3N3-PRO-CRACK GITHUB_BRANCH=main bash ./N3N3-PRO
 ```
 
 Después de instalar, entrar al panel con:
@@ -143,7 +143,7 @@ El actualizador permite elegir rama, compara la versión instalada con GitHub y 
 Actualización forzada del actualizador:
 
 ```bash
-wget -O /bin/attscript https://raw.githubusercontent.com/eze1087/EL-N3N3-IA-PRO-CODE/refs/heads/main/Modulos/attscript
+wget -O /bin/attscript https://raw.githubusercontent.com/zuri360/N3N3-PRO-CRACK/refs/heads/main/Modulos/attscript
 chmod 755 /bin/attscript
 /bin/attscript
 ```

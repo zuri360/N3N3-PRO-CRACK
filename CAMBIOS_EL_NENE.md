@@ -33,7 +33,7 @@
 Los instaladores quedaron apuntando por defecto a:
 
 ```bash
-eze1087/EL-N3N3-IA-PRO-CODE/main
+zuri360/N3N3-PRO-CRACK/main
 ```
 
 Si el repositorio va a tener otro usuario/nombre, editá `N3N3-PRO`, `script/install`, `script/64/Plus`, `script/arm64/Plus` e `Install/list`, o ejecutá el instalador con las variables `GITHUB_USER`, `GITHUB_REPO` y `GITHUB_BRANCH` cuando uses `N3N3-PRO`.

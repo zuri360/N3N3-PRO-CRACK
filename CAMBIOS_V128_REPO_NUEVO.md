@@ -1,6 +1,6 @@
 # Cambios V-1.28 N3N3-1A-PR0
 
-- Repositorio principal cambiado a `eze1087/EL-N3N3-IA-PRO-CODE`.
+- Repositorio principal cambiado a `zuri360/N3N3-PRO-CRACK`.
 - Rama principal cambiada a `main`.
 - Instalador `ssh-plus` actualizado al nuevo RAW.
 - `script/install`, `script/64/Plus`, `script/arm64/Plus`, `Install/list`, `attscript`, `verifatt` y menús actualizados.
