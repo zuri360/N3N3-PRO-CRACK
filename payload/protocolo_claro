@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+# NNCORE_RUNTIME_V739 payload/protocolo_claro
+if [[ "$BASH_SOURCE" != "$0" ]]; then
+  declare -p _NNCORE_LIB_SOURCES 2>/dev/null | grep -q "^declare -[a-zA-Z]*A[a-zA-Z]* " || { echo "[NNCore] Biblioteca fuera del runtime" >&2; return 70; }
+  [[ -v _NNCORE_LIB_SOURCES["payload/protocolo_claro"] ]] || { echo "[NNCore] Biblioteca fuera del runtime" >&2; return 70; }
+  eval "${_NNCORE_LIB_SOURCES["payload/protocolo_claro"]}"
+else
+  exec "${_NNCORE_EXE:-/usr/local/bin/n3n3-core}" run "payload/protocolo_claro" --as "$0" -- "$@"
+fi
+
+# N3N3_PROTOCOLO_CLARO_N3BHTTP_V682 N3N3_PROTOCOLO_CLARO_AUTOSTART_V692 N3N3_PROTOCOLO_CLARO_SHARED_RELEASE_V700 N3N3_CLARO_SHARED_RELEASE_V116 N3N3_CLARO_RUNTIME_SYNC_V707

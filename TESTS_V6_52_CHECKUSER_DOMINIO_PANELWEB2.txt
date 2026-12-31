@@ -1,0 +1,18 @@
+N3N3-1A-PR0 — PRUEBAS v6.52
+
+[OK] Modulos/checkuser_ssl_panel validado con bash -n
+[OK] Modulos/menu_checkuser validado con bash -n
+[OK] Python interno del CheckUser validado con py_compile
+[OK] Puerto HTTPS público seleccionable entre 1024 y 65535
+[OK] El puerto 80 no se usa como endpoint permanente del CheckUser
+[OK] /count implementado
+[OK] /check/USUARIO?deviceId=ID implementado
+[OK] Campos exactos PanelWEB2 presentes
+[OK] Compatibilidad anterior de usuario/contraseña conservada
+[OK] Copia integrada de reparación sincronizada
+[OK] Opción [06] usa el mismo color del resto del menú
+[OK] Marcadores de versión actualizados a v6.52
+
+NOTA:
+Let's Encrypt HTTP-01 requiere el puerto 80 solamente durante la emisión inicial del certificado.
+El servicio público queda escuchando únicamente en el puerto HTTPS elegido por el usuario.

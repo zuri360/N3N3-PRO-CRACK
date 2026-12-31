@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+# NNCORE_RUNTIME_V739 Modulos/renovar_gb
+if [[ "$BASH_SOURCE" != "$0" ]]; then
+  declare -p _NNCORE_LIB_SOURCES 2>/dev/null | grep -q "^declare -[a-zA-Z]*A[a-zA-Z]* " || { echo "[NNCore] Biblioteca fuera del runtime" >&2; return 70; }
+  [[ -v _NNCORE_LIB_SOURCES["Modulos/renovar_gb"] ]] || { echo "[NNCore] Biblioteca fuera del runtime" >&2; return 70; }
+  eval "${_NNCORE_LIB_SOURCES["Modulos/renovar_gb"]}"
+else
+  exec "${_NNCORE_EXE:-/usr/local/bin/n3n3-core}" run "Modulos/renovar_gb" --as "$0" -- "$@"
+fi
+
+# N3N3_RENOVAR_GB_HELPERS_FIX_V677

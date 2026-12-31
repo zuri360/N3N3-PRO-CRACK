@@ -1,0 +1,21 @@
+# Cambios - versión y actualización desde GitHub
+
+- Se agregó opción visible en el menú principal: `[16] ACTUALIZAR GITHUB`.
+- Se mantuvo también la actualización dentro de `MAS OPCIONES` como `[09] ACTUALIZAR GITHUB`.
+- Se reescribió `Modulos/attscript` para actualizar desde la rama configurada de GitHub.
+- El actualizador usa por defecto:
+  - Usuario: `eze1087`
+  - Repo: `SSHPLUS`
+  - Rama: `main`
+- El menú ahora muestra arriba:
+  - versión instalada
+  - fecha/hora de última actualización
+  - estado de actualización
+- La versión queda guardada en:
+  - `/bin/versao`
+  - `/etc/SSHPlus/version`
+  - `/etc/SSHPlus/version_info`
+- La fecha de actualización queda guardada en:
+  - `/etc/SSHPlus/last_update`
+- Se corrigió `verifatt` para verificar versiones desde GitHub y no desde dominios viejos.
+- `Install/list` guarda la configuración GitHub en `/etc/SSHPlus/github.conf` para futuras actualizaciones.

@@ -1,0 +1,11 @@
+N3N3-IA-PRO v6.93 — PRUEBAS TOKEN PIN 4
+
+- PIN alfanumérico exacto A1b2: ACEPTADO.
+- PIN numérico exacto 0000: ACEPTADO.
+- Clave alfanumérica de ejemplo MiClave-26: ACEPTADA.
+- Claves normales de 6 y 64 caracteres: ACEPTADAS.
+- 123, 12345, 12a4 y abcd: RECHAZADAS.
+- Espacios, dos puntos y longitud mayor a 64: RECHAZADOS.
+- Sintaxis Bash del módulo TOKEN/HWID: OK.
+- Entradas API del Bot Admin y lógica HWID/SSH común: sin cambios funcionales.
+- Versiones raíz, Modulos, Install y Sistema: v6.93.

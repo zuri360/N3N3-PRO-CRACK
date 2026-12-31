@@ -1,0 +1,271 @@
+{
+  "missing_original_files": [],
+  "new_files": [
+    "CAMBIOS_v7_21.md",
+    "Modulos/n3n3_checkuser_data.py",
+    "Modulos/n3n3_checkuser_refresh",
+    "tests/test_v721_checkuser.py",
+    "tests/test_v721_checkuser_refresh.py",
+    "tests/test_v721_ia_defaults.py",
+    "tests/test_v721_optimization_ui.py",
+    "tests/test_v721_release_integration.py"
+  ],
+  "changed_files": [
+    "diagnostico_actualizacion.sh",
+    "VERSION",
+    "N3N3_LOCAL_IMPACT_V552.sh",
+    "server.key",
+    "versao",
+    "compile.sh",
+    "ssh-plus",
+    "attscript",
+    "n3n3_update_impact_check",
+    "menu",
+    "open.py",
+    "puente",
+    "N3N3-PRO",
+    "script/install",
+    "ModulosIA/n3n3_ia_assistant",
+    "Install/versao",
+    "Install/list",
+    "Modulos/n3n3_vps_lite_swap.py",
+    "Modulos/protocolo_claro",
+    "Modulos/n3n3_license_client",
+    "Modulos/checkuser_go",
+    "Modulos/ackclear",
+    "Modulos/n3n3_security_engine",
+    "Modulos/conexion_manager",
+    "Modulos/checkuser_ssl_panel",
+    "Modulos/n3n3_ia_assistant",
+    "Modulos/versao",
+    "Modulos/checkuser_panelweb2",
+    "Modulos/n3n3_vps_lite",
+    "Modulos/attscript",
+    "Modulos/n3n3_update_impact_check",
+    "Modulos/menu",
+    "Modulos/checkuser2052",
+    "Modulos/optimizar_vps",
+    "Modulos/mantenimiento",
+    "Modulos/ddos",
+    "Modulos/menu_checkuser",
+    "Modulos/puente",
+    "Sistema/versao",
+    "script/arm64/Plus",
+    "script/64/Plus"
+  ],
+  "syntax": [
+    {
+      "file": "diagnostico_actualizacion.sh",
+      "syntax": "bash",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "file": "N3N3_LOCAL_IMPACT_V552.sh",
+      "syntax": "bash",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "file": "server.key",
+      "syntax": "bash",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "file": "compile.sh",
+      "syntax": "bash",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "file": "ssh-plus",
+      "syntax": "bash",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "file": "attscript",
+      "syntax": "bash",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "file": "n3n3_update_impact_check",
+      "syntax": "bash",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "file": "menu",
+      "syntax": "bash",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "file": "open.py",
+      "syntax": "bash",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "file": "puente",
+      "syntax": "bash",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "file": "N3N3-PRO",
+      "syntax": "bash",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "file": "script/install",
+      "syntax": "bash",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "file": "ModulosIA/n3n3_ia_assistant",
+      "syntax": "bash",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "file": "Install/list",
+      "syntax": "bash",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "file": "Modulos/n3n3_vps_lite_swap.py",
+      "syntax": "python37",
+      "ok": true
+    },
+    {
+      "file": "Modulos/protocolo_claro",
+      "syntax": "bash",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "file": "Modulos/n3n3_license_client",
+      "syntax": "bash",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "file": "Modulos/checkuser_go",
+      "syntax": "bash",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "file": "Modulos/ackclear",
+      "syntax": "bash",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "file": "Modulos/n3n3_security_engine",
+      "syntax": "python37",
+      "ok": true
+    },
+    {
+      "file": "Modulos/conexion_manager",
+      "syntax": "bash",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "file": "Modulos/checkuser_ssl_panel",
+      "syntax": "bash",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "file": "Modulos/n3n3_ia_assistant",
+      "syntax": "bash",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "file": "Modulos/checkuser_panelweb2",
+      "syntax": "bash",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "file": "Modulos/n3n3_vps_lite",
+      "syntax": "python37",
+      "ok": true
+    },
+    {
+      "file": "Modulos/attscript",
+      "syntax": "bash",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "file": "Modulos/n3n3_update_impact_check",
+      "syntax": "bash",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "file": "Modulos/menu",
+      "syntax": "bash",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "file": "Modulos/checkuser2052",
+      "syntax": "bash",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "file": "Modulos/optimizar_vps",
+      "syntax": "bash",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "file": "Modulos/mantenimiento",
+      "syntax": "bash",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "file": "Modulos/ddos",
+      "syntax": "bash",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "file": "Modulos/menu_checkuser",
+      "syntax": "bash",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "file": "Modulos/puente",
+      "syntax": "bash",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "file": "script/arm64/Plus",
+      "syntax": "bash",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "file": "script/64/Plus",
+      "syntax": "bash",
+      "ok": true,
+      "error": ""
+    }
+  ]
+}

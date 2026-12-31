@@ -1,0 +1,42 @@
+VALIDACION N3N3 v7.27 / MANAGER v3.76
+Base: N3N3 v7.26 / Manager v3.75; Backend v5.55 intacto.
+Pruebas: 422; fallos: 0; errores: 0; omitidas: 0. Específicas nuevas: 29.
+Reproducción sintética: Tele, vence 23/10/2026, 29 días, 4 autorizadas.
+Antes: Clave: Oculta (identidad sin verificar).
+Después: Clave: Tele_demo_4! (FICTICIA, no corresponde a la clave real del VPS).
+La tarjeta mantiene cuatro renglones y verde. Colores amarillo/rojo comprobados.
+Online idéntico byte a byte: 96 comparaciones.
+Selección TOKEN/HWID idéntica byte a byte: 96 comparaciones.
+Lista general con metadatos completos idéntica: 24 comparaciones.
+Lista general con clave repuesta y aviso obsoleto retirado: 72 comparaciones;
+no hay ninguna otra diferencia. Cabecera y resumen idénticos: 8 comparaciones.
+Mismos renderizadores y mismo cálculo de estado/conexiones (comparación AST).
+Archivos fuente originales idénticos: 766. Originales eliminados: 0.
+No se ejecutó actualización en VPS ni publicación GitHub; conexión remota offline.
+
+Install/list: bash -n OK
+Modulos/attscript: bash -n OK
+Modulos/conexion_manager: bash -n OK
+Modulos/menu: bash -n OK
+Modulos/n3n3_license_client: bash -n OK
+Modulos/n3n3_update_impact_check: bash -n OK
+Modulos/n3n3_user_list.py: Python 3.7 AST OK
+Modulos/n3n3_vps_lite: Python 3.7 AST OK
+Modulos/puente: bash -n OK
+N3N3-PRO: bash -n OK
+attscript: bash -n OK
+compile.sh: bash -n OK
+menu: bash -n OK
+n3n3_update_impact_check: bash -n OK
+open.py: bash -n OK
+puente: bash -n OK
+script/64/Plus: bash -n OK
+script/arm64/Plus: bash -n OK
+script/install: bash -n OK
+server.key: bash -n OK
+ssh-plus: bash -n OK
+tests/test_v718_user_lists.py: Python 3.7 AST OK
+tests/test_v725_compact_lists.py: Python 3.7 AST OK
+tests/test_v726_general_colors.py: Python 3.7 AST OK
+tests/test_v727_ssh_password.py: Python 3.7 AST OK
+manager.py: Python 3.7 AST OK; APP_VERSION only

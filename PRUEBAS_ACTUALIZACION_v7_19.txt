@@ -1,0 +1,23 @@
+N3N3-IA-PRO v7.19 / Manager v3.68 - verificación aislada
+Fecha: 2026-09-22
+
+Pruebas nuevas del actualizador: 48/48 correctas.
+Preservación de módulos/servicios/cron: 20/20 correctas.
+Regresión UI/perfiles/informe v7.12-v7.13: 27/27 correctas.
+Total: 95/95 pruebas.
+
+Comandos ejecutados:
+  bundle: python3 -m unittest discover -s tests -p 'test_v719*.py' -v
+  manager: python3 -m unittest discover -s tests -p test_v719_module_preservation.py -v
+  bundle: python3 -m unittest discover -s tests -p 'test_v71[23]*.py' -v
+
+Validaciones adicionales:
+- Sintaxis Bash de los instaladores, actualizador, módulos, menús y diagnóstico.
+- Sintaxis Manager compatible con Python 3.7.
+- Install/list embebido coincide byte por byte en Plus64, arm64 y open.py.
+- Verificador de impacto idéntico en canónicos y heredocs de menú/actualizador.
+- server.key idéntico al instalador canónico script/install.
+
+Las pruebas usan archivos temporales y comandos simulados. No ejecutan
+instalaciones reales, no modifican cuentas/servicios del host ni realizan pagos.
+La causa exacta de la VPS afectada requiere su diagnóstico o revisión directa.

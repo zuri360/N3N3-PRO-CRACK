@@ -1,0 +1,19 @@
+N3N3 v7.16 / WhatsApp v4.53 / Manager v3.61
+Fecha: 2026-09-17
+
+Resultados:
+- 55 pruebas Node: 29 regresiones Mercado Pago/ventas + 26 activación APP.
+- 73 pruebas Python: 4 moneda/configuración + 9 configuración APP/API local + 60 actualización y reporte.
+- Total: 128 aprobadas, 0 fallidas.
+
+Comandos (desde el paquete):
+node --test tests/test_v715_whatsapp_payments.js tests/test_v716_app_activation.js
+cd tests
+python3 -m unittest test_v715_whatsapp_currency_config test_v716_app_config_accounts test_whatsapp_refresh_transaction test_v710_whatsapp_refresh_hooks test_v713_update_report
+
+Node >=22.13 para el adaptador de pruebas node:sqlite. El runtime de producción conserva sqlite3 y las dependencias existentes.
+
+SQLite real temporal; Mercado Pago, WhatsApp y comandos de cuentas simulados.
+El módulo Bash TOKEN/HWID se prueba con funciones extraídas, archivos NSS temporales y comandos de alta simulados, incluyendo el fallback real de identificadores largos. Sin alterar usuarios, servicios ni credenciales del entorno.
+
+Pruebas de sintaxis Bash y JavaScript aprobadas. El validador de distribución comprueba copias y ZIPs internos. El paquete Manager final se comprueba con el preflight del actualizador v3.57, detenido antes de instalar.

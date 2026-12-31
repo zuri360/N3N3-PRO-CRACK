@@ -1,0 +1,27 @@
+test_bhttp_enter_defaults_and_udp_redirect (__main__.ClaroGuided.test_bhttp_enter_defaults_and_udp_redirect) ... ok
+test_confirmed_conflict_stops_only_socket_owner (__main__.ClaroGuided.test_confirmed_conflict_stops_only_socket_owner) ... ok
+test_eof_does_not_create_bhttp_or_start_service (__main__.ClaroGuided.test_eof_does_not_create_bhttp_or_start_service) ... ok
+test_existing_bhttp_configuration_and_live_connections_preserved (__main__.ClaroGuided.test_existing_bhttp_configuration_and_live_connections_preserved) ... ok
+test_hcr_enter_uses_8880_existing_optimized_defaults_and_udp (__main__.ClaroGuided.test_hcr_enter_uses_8880_existing_optimized_defaults_and_udp) ... ok
+test_hcr_eof_aborts_activation (__main__.ClaroGuided.test_hcr_eof_aborts_activation) ... ok
+test_hcr_existing_turbo_remains_live_and_unchanged (__main__.ClaroGuided.test_hcr_existing_turbo_remains_live_and_unchanged) ... ok
+test_hcr_failed_port_change_restores_configuration_unit_and_binary (__main__.ClaroGuided.test_hcr_failed_port_change_restores_configuration_unit_and_binary) ... ok
+test_hcr_layout_fits_phone_and_desktop (__main__.ClaroGuided.test_hcr_layout_fits_phone_and_desktop) ... ok
+test_listener_pid_must_match_exactly (__main__.ClaroGuided.test_listener_pid_must_match_exactly) ... ok
+test_main_layout_fits_phone_and_desktop (__main__.ClaroGuided.test_main_layout_fits_phone_and_desktop) ... ok
+test_manual_stop_removes_recovery_and_reboot_start (__main__.ClaroGuided.test_manual_stop_removes_recovery_and_reboot_start) ... ok
+test_metrics_cannot_reuse_gateway_port (__main__.ClaroGuided.test_metrics_cannot_reuse_gateway_port) ... ok
+test_port_refusal_causes_no_mutation (__main__.ClaroGuided.test_port_refusal_causes_no_mutation) ... ok
+test_ssh_admin_socket_cannot_be_released (__main__.ClaroGuided.test_ssh_admin_socket_cannot_be_released) ... ok
+test_udp_defaults_metrics_and_listen (__main__.ClaroGuided.test_udp_defaults_metrics_and_listen) ... ok
+test_udp_preserves_custom_listen_metrics_and_limits (__main__.ClaroGuided.test_udp_preserves_custom_listen_metrics_and_limits) ... ok
+test_watch_does_not_restart_disabled_or_license_blocked (__main__.ClaroGuided.test_watch_does_not_restart_disabled_or_license_blocked) ... ok
+test_watch_does_not_touch_healthy_listener_or_another_owner (__main__.ClaroGuided.test_watch_does_not_touch_healthy_listener_or_another_owner) ... ok
+test_watch_install_enables_bounded_timer_without_restart (__main__.ClaroGuided.test_watch_install_enables_bounded_timer_without_restart) ... ok
+test_watch_query_failure_does_not_guess_missing_ports (__main__.ClaroGuided.test_watch_query_failure_does_not_guess_missing_ports) ... ok
+test_watch_requires_two_misses_then_cooldown (__main__.ClaroGuided.test_watch_requires_two_misses_then_cooldown) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 2.881s
+
+OK

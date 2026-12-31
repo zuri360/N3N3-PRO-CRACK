@@ -1,0 +1,17 @@
+{
+  "tests": 328,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "passed": true,
+  "new_speedtest_tests": 19,
+  "patterns": [
+    "test_v718*.py",
+    "test_v719_installer_dependencies.py",
+    "test_v721*.py",
+    "test_v722*.py",
+    "test_v723*.py",
+    "test_v724*.py"
+  ],
+  "seconds": 14.506
+}

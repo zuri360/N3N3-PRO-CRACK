@@ -1,0 +1,39 @@
+N3N3-IA-PRO v7.02 — MATRIZ DE PRUEBAS SEGURIDAD IA
+
+RESULTADO: TODO OK
+
+Pruebas ejecutadas el 01/09/2026:
+
+- Sintaxis Bash de menús, instalador, actualizador, IA y módulo de seguridad.
+- Compilación Python del motor local.
+- Tráfico normal sin eventos ni bloqueos.
+- Alerta roja únicamente después de dos muestras críticas.
+- Modo MONITOR sin acciones reales.
+- Modo AUTO con bloqueo temporal reversible y auditoría.
+- Lista segura sin falsos bloqueos.
+- Alerta de usuario con identificación TOKEN/HWID cuando corresponde.
+- Ventana roja: aceptar, ignorar, posponer y activar automático.
+- Protección de root, cuentas de sistema e IP de administración.
+- Ausencia de eliminación automática.
+- Límites systemd de CPU, memoria y tiempo.
+- Integridad del ZIP completo y del parche.
+
+RESULTADOS AUTOMATIZADOS
+
+- tests/test_v702_security_engine.py: 9/9 OK.
+- Tráfico normal: VERDE, sin alerta y sin bloqueo.
+- MONITOR: primera señal roja sin acción; segunda señal crea alerta; 0 bloqueos.
+- AUTO: un único bloqueo temporal reversible; no repite la acción en el tercer scan.
+- Lista segura: señal crítica ignorada correctamente; estado VERDE.
+- Usuario abusivo: atribución local correcta; MONITOR no lo deshabilita.
+- root e IP inválida: rechazados.
+- Emergencia vencida: retorno automático a AUTO.
+- Código del motor: no contiene userdel; eliminación solo existe en popup con
+  confirmación textual exacta y respaldo.
+- Popup pseudo-TTY: render, recomendación, ignorar y auditoría OK.
+- Rendimiento real de una muestra en mesa: 0,057 s.
+- Rendimiento de 50 muestras simuladas: 1,991 s total.
+- Bash `-n`: ddos, menu, modo_conexion, IA e Install/list OK.
+- Python compile: n3n3_security_engine OK.
+- Parche v7.01 -> v7.02 ejecutado contra una raíz aislada: instalación,
+  versión, respaldo previo y conservación de archivos v7.01 OK.

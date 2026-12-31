@@ -1,0 +1,2 @@
+DTunnel Protocol Server v3.2.0
+Binarios oficiales integrados: amd64, arm64, arm, 386

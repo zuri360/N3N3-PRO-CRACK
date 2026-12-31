@@ -1,0 +1,84 @@
+#!/usr/bin/env bash
+# NENECORE_BOOTSTRAP_V739
+# NeneCore Security: transporte y verificación del paquete firmado.
+set -Eeuo pipefail
+[[ $EUID == 0 ]] || { echo 'Ejecutá como root.' >&2; exit 1; }
+BASE="${RAW_BASE:-}"
+MGR="${N3N3_MANAGER_URL:-}"
+[[ -n "$MGR" || ! -r /etc/N3N3/manager_url ]] || MGR="$(head -1 /etc/N3N3/manager_url)"
+if [[ -z "$BASE" && -n "$MGR" ]]; then BASE="${MGR%/}/dl"; fi
+BASE="${BASE:-https://raw.githubusercontent.com/eze1087/EL-N3N3-IA-PRO-CODE/main}"
+[[ "$BASE" =~ ^https?:// ]] || exit 1
+export RAW_BASE="${BASE%/}"
+[[ -z "$MGR" ]] || export N3N3_MANAGER_URL="$MGR"
+for cmd in curl python3 openssl sha256sum; do
+  if ! command -v "$cmd" >/dev/null; then
+    DEBIAN_FRONTEND=noninteractive apt-get update -qq || true
+    DEBIAN_FRONTEND=noninteractive apt-get install -y -qq curl python3 openssl ca-certificates coreutils
+    break
+  fi
+done
+# N3N3_ED25519_BACKEND_V742: use the distribution Python cryptography backend.
+n3n3_ed25519_ready(){
+  python3 -I -c 'from cryptography.hazmat.primitives.asymmetric.ed25519 import Ed25519PublicKey; Ed25519PublicKey.from_public_bytes(bytes(32))' >/dev/null 2>&1
+}
+if ! n3n3_ed25519_ready; then
+  # N3N3_CRYPTO_APT_FALLBACK_V782: a broken mirror (404 on the Debian 11 security repository) must not stop the installer.
+  DEBIAN_FRONTEND=noninteractive apt-get update -qq || true
+  DEBIAN_FRONTEND=noninteractive apt-get install -y -qq python3 python3-cryptography || true
+  if ! n3n3_ed25519_ready; then
+    # Try every version the configured repositories offer (base release included), newest first.
+    for n3n3_crypto_version in $(apt-cache madison python3-cryptography 2>/dev/null | awk -F'|' '{gsub(/[[:space:]]/,"",$2); if ($2!="" && !seen[$2]++) print $2}'); do
+      DEBIAN_FRONTEND=noninteractive apt-get install -y -qq python3 "python3-cryptography=$n3n3_crypto_version" || true
+      if n3n3_ed25519_ready; then break; fi
+    done
+  fi
+  n3n3_ed25519_ready || { echo '[ERROR] No hay un verificador Ed25519 compatible. No se ejecutara el Core descargado.' >&2; exit 1; }
+fi
+case "$(uname -m)" in x86_64)arch=amd64;;aarch64)arch=arm64;;armv7l|armv6l)arch=arm;;i?86)arch=386;;*)echo 'Arquitectura no soportada.' >&2;exit 1;;esac
+stage=$(mktemp -d);trap 'rm -rf -- "$stage"' EXIT
+base="$RAW_BASE"
+curl -kfsSL --connect-timeout 5 --max-time 30 --max-filesize 4194304 "$base/SECURITY_RELEASE.json?ts=$(date +%s)" -o "$stage/n3n3-core.release.json"
+curl -kfsSL --connect-timeout 5 --max-time 180 --max-filesize 67108864 "$base/IA_N3N3/core/bin/n3n3-core-linux-$arch?ts=$(date +%s)" -o "$stage/n3n3-core"
+python3 -I - "$stage" "$arch" <<'PY'
+import base64,hashlib,json,pathlib,re,sys
+p=pathlib.Path(sys.argv[1]);env=json.loads((p/'n3n3-core.release.json').read_text())
+decode=lambda x:base64.urlsafe_b64decode(x+'='*(-len(x)%4))
+payload=decode(env['payload_b64']);sig=decode(env['signature_b64'])
+assert len(payload)<=4194304 and len(sig)==64 and env['kid']=='n3n3-production-2026-10'
+# Ed25519 public key pinned to the existing production verification key.
+from cryptography.exceptions import InvalidSignature
+from cryptography.hazmat.primitives.asymmetric.ed25519 import Ed25519PublicKey
+try:
+ Ed25519PublicKey.from_public_bytes(base64.b64decode('+v1cMD9wZXIMu435xVeBwzodp8LYs6i+4WAlpNlK8pk=')).verify(sig,payload)
+except InvalidSignature:
+ raise SystemExit('[SEGURIDAD] Firma Ed25519 invalida; no se ejecutara el Core.')
+c=json.loads(payload)
+assert c['typ']=='n3n3-release-v1' and c['product']=='n3n3-ia-pro' and c['kid']==env['kid']
+assert re.fullmatch(r'v[0-9]+\.[0-9]+',c['version']) and tuple(map(int,c['version'][1:].split('.'))) >= (7,39)
+assert hashlib.sha256((p/'n3n3-core').read_bytes()).hexdigest()==c['files']['IA_N3N3/core/bin/n3n3-core-linux-'+sys.argv[2]]
+PY
+chmod 755 "$stage/n3n3-core"
+# V744: the signed v7.36 bridge has no verify-file subcommand.
+# The staged verifier is selected only after the pinned Ed25519+SHA256 checks above.
+verifier="$stage/n3n3-core"
+if [[ -x /usr/local/bin/n3n3-core ]]; then
+  installed_version=$(/usr/local/bin/n3n3-core version)
+  case "$installed_version" in
+    v7.36-lab-bridge.1) : ;;
+    *) verifier=/usr/local/bin/n3n3-core ;;
+  esac
+fi
+"$verifier" verify-file "$stage/n3n3-core.release.json" "IA_N3N3/core/bin/n3n3-core-linux-$arch" "$stage/n3n3-core"
+mkdir -p /usr/local/lib/n3n3 /var/lib/n3n3
+install -m 755 "$stage/n3n3-core" /usr/local/lib/n3n3/n3n3-core.new
+install -m 644 "$stage/n3n3-core.release.json" /usr/local/lib/n3n3/n3n3-core.release.json.new
+mv -Tf /usr/local/lib/n3n3/n3n3-core.release.json.new /usr/local/lib/n3n3/n3n3-core.release.json
+mv -Tf /usr/local/lib/n3n3/n3n3-core.new /usr/local/lib/n3n3/n3n3-core
+ln -sfn /usr/local/lib/n3n3/n3n3-core /usr/local/bin/n3n3-core
+install -m 600 "$stage/n3n3-core.release.json" /var/lib/n3n3/SECURITY_RELEASE.json
+# El manifiesto de esta ejecución ya pasó Ed25519 y la verificación del Core.
+snapshot_sha=$(sha256sum "$stage/n3n3-core.release.json")
+N3N3_SIGNED_INSTALL_MANIFEST="$stage/n3n3-core.release.json" \
+N3N3_SIGNED_INSTALL_SHA256="${snapshot_sha%% *}" \
+/usr/local/bin/n3n3-core run "N3N3-PRO" --as "$0" -- "$@"

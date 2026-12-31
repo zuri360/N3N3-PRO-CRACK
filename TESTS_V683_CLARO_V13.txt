@@ -1,0 +1,42 @@
+N3N3-IA-PRO v6.86 / Manager v3.20 / N3N3-CLARO-PRO v1.3
+Fecha UTC: 2026-08-24
+
+APK analizada
+- Archivo interno: base.apk
+- SHA256: bdd02973b254c5030c81a57fd78bb32ad304df551ea0cc64ef77754446e553f1
+- Clase comprobada: com.frontera.vpn.BhttpBridge
+
+Contrato comprobado en bytecode
+- request: mode[1] + sid[16] + sequence[8 BE] + length[4 BE] + body
+- response: status[1] + length[4 BE] + body
+- modos 0/1/2/3/4
+- BHP1
+- crypt SHA-256/XOR, semilla de 30 bytes
+- registro UPLOAD seq=0 vacío
+- batch=8, download=1399, upload=32768
+
+Prueba dinámica local
+FRONTERA_RAW_BHTTP_OK
+- probe BHP1: OK
+- registro: OK
+- 2 uploads fuera de orden: OK
+- reconstrucción ordenada hacia backend SSH: OK
+- banner/respuesta SSH por batch: OK
+- ACK: OK
+
+Compilación
+- linux/amd64: OK
+- linux/386: OK
+- linux/arm: OK
+- linux/arm64: OK
+
+Licencias Manager (AST SHA256 antes = después)
+- validate_activation: ec3635ecddaf0bc200591bf30eda62ee62f1c2f75a696f570f5a18b892ec86ac
+- check_license: 9aeb4b508d3075591c98b1af50ec31acbd6a04e6b208415d5d8bf0c3c75987bf
+- validate_backend_activation: e4d626eeea9c425ab8bddfcab63854f56040dae6253e6d68f50a6214387de7cc
+- validate_proto_mini_activation: af98f421cc748995830ea78ee22fbfbf2c2e8f2ef730bb95f81ee333c199cedc
+
+Precisión
+No se ejecutó base.apk en un teléfono Android real contra una VPS pública desde
+este entorno. La compatibilidad dinámica comprobada reproduce el contrato exacto
+extraído de BhttpBridge, pero la prueba Android/VPS sigue siendo obligatoria.

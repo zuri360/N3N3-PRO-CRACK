@@ -1,0 +1,31 @@
+test_active_ssh_preserves_password_and_limit (test_v711_rufu_backup.ParserTests.test_active_ssh_preserves_password_and_limit) ... ok
+test_alias_sanitized_no_field_injection (test_v711_rufu_backup.ParserTests.test_alias_sanitized_no_field_injection) ... ok
+test_date_formats_and_today (test_v711_rufu_backup.ParserTests.test_date_formats_and_today) ... ok
+test_duplicate_between_sections_reported (test_v711_rufu_backup.ParserTests.test_duplicate_between_sections_reported) ... ok
+test_empty_sections_are_compatible (test_v711_rufu_backup.ParserTests.test_empty_sections_are_compatible) ... ok
+test_expired_only_is_compatible_empty_plan (test_v711_rufu_backup.ParserTests.test_expired_only_is_compatible_empty_plan) ... ok
+test_hwid_classic_boundaries_no_truncation (test_v711_rufu_backup.ParserTests.test_hwid_classic_boundaries_no_truncation) ... ok
+test_hwid_only_no_ssh_required (test_v711_rufu_backup.ParserTests.test_hwid_only_no_ssh_required) ... ok
+test_invalid_date_never_grants_days (test_v711_rufu_backup.ParserTests.test_invalid_date_never_grants_days) ... ok
+test_invalid_json_and_section_are_rejected (test_v711_rufu_backup.ParserTests.test_invalid_json_and_section_are_rejected) ... ok
+test_invalid_password_types_and_controls (test_v711_rufu_backup.ParserTests.test_invalid_password_types_and_controls) ... ok
+test_mixed_backup_and_expired_ssh (test_v711_rufu_backup.ParserTests.test_mixed_backup_and_expired_ssh) ... ok
+test_private_plan_and_report (test_v711_rufu_backup.ParserTests.test_private_plan_and_report) ... ok
+test_reserved_and_unsafe_names (test_v711_rufu_backup.ParserTests.test_reserved_and_unsafe_names) ... ok
+test_supplied_backup (test_v711_rufu_backup.ParserTests.test_supplied_backup) ... ok
+test_utf8_bom (test_v711_rufu_backup.ParserTests.test_utf8_bom) ... ok
+test_01_validate_makes_no_accounts (test_v711_rufu_backup.RestoreFixtureTests.test_01_validate_makes_no_accounts) ... ok
+test_02_restore_ssh_numeric_hwid_and_native_metadata (test_v711_rufu_backup.RestoreFixtureTests.test_02_restore_ssh_numeric_hwid_and_native_metadata) ... ok
+test_03_repeat_omits_existing_preserves_databases (test_v711_rufu_backup.RestoreFixtureTests.test_03_repeat_omits_existing_preserves_databases) ... ok
+test_04_explicit_update_and_prebackup_hwid (test_v711_rufu_backup.RestoreFixtureTests.test_04_explicit_update_and_prebackup_hwid) ... ok
+test_05_cross_type_collision_and_system_user_protected (test_v711_rufu_backup.RestoreFixtureTests.test_05_cross_type_collision_and_system_user_protected) ... ok
+test_06_expired_only_and_cancel_do_not_modify_accounts (test_v711_rufu_backup.RestoreFixtureTests.test_06_expired_only_and_cancel_do_not_modify_accounts) ... ok
+test_07_supplied_backup_restore_flow (test_v711_rufu_backup.RestoreFixtureTests.test_07_supplied_backup_restore_flow) ... ok
+test_08_password_failure_removes_only_new_account (test_v711_rufu_backup.RestoreFixtureTests.test_08_password_failure_removes_only_new_account) ... ok
+test_09_useradd_failure_is_reported (test_v711_rufu_backup.RestoreFixtureTests.test_09_useradd_failure_is_reported) ... ok
+test_10_backup_failure_prevents_account_changes (test_v711_rufu_backup.RestoreFixtureTests.test_10_backup_failure_prevents_account_changes) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 7.446s
+
+OK

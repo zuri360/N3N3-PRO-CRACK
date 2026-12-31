@@ -1,0 +1,68 @@
+--- /tmp/main_orig.go	2026-12-13 02:03:42.450535872 -0300
++++ dnstt-server/main.go	2026-12-13 02:04:08.241589972 -0300
+@@ -448,7 +448,11 @@
+ 
+ 	if question.Type != dns.RRTypeTXT {
+ 		// We only support QTYPE == TXT.
+-		resp.Flags |= dns.RcodeNameError
++		// N3N3: answer NOERROR/NODATA instead of NXDOMAIN. Resolvers that
++		// do QNAME minimization (RFC 7816) first ask for the bare domain
++		// or partial names with A/NS; an NXDOMAIN there makes them treat
++		// the whole subtree as nonexistent (RFC 8020) and they never send
++		// the real TXT queries.
+ 		// No log message here; it's common for recursive resolvers to
+ 		// send NS or A queries when the client only asked for a TXT. I
+ 		// suspect this is related to QNAME minimization, but I'm not
+@@ -461,9 +465,8 @@
+ 	payload := make([]byte, base32Encoding.DecodedLen(len(encoded)))
+ 	n, err := base32Encoding.Decode(payload, encoded)
+ 	if err != nil {
+-		// Base32 error, make like the name doesn't exist.
+-		resp.Flags |= dns.RcodeNameError
+-		log.Printf("NXDOMAIN: base32 decoding: %v", err)
++		// Base32 error (e.g. a partial name sent during QNAME
++		// minimization). N3N3: NOERROR/NODATA, see above.
+ 		return resp, nil
+ 	}
+ 	payload = payload[:n]
+@@ -492,6 +495,10 @@
+ 	Resp     *dns.Message
+ 	Addr     net.Addr
+ 	ClientID turbotunnel.ClientID
++	// N3N3: Fill is true only for real tunnel queries (TXT with a
++	// ClientID). Other NOERROR responses (NODATA for QNAME
++	// minimization) are sent with an empty Answer section.
++	Fill bool
+ }
+ 
+ // recvLoop repeatedly calls dnsConn.ReadFrom, extracts the packets contained in
+@@ -535,16 +542,14 @@
+ 				ttConn.QueueIncoming(p, clientID)
+ 			}
+ 		} else {
+-			// Payload is not long enough to contain a ClientID.
+-			if resp != nil && resp.Rcode() == dns.RcodeNoError {
+-				resp.Flags |= dns.RcodeNameError
+-				log.Printf("NXDOMAIN: %d bytes are too short to contain a ClientID", n)
+-			}
++			// Payload is not long enough to contain a ClientID (e.g. the
++			// bare domain or a minimized name). N3N3: leave it as
++			// NOERROR/NODATA instead of NXDOMAIN, see responseFor.
+ 		}
+ 		// If a response is called for, pass it to sendLoop via the channel.
+ 		if resp != nil {
+ 			select {
+-			case ch <- &record{resp, addr, clientID}:
++			case ch <- &record{resp, addr, clientID, n == len(clientID)}:
+ 			default:
+ 			}
+ 		}
+@@ -569,7 +574,7 @@
+ 			}
+ 		}
+ 
+-		if rec.Resp.Rcode() == dns.RcodeNoError && len(rec.Resp.Question) == 1 {
++		if rec.Fill && rec.Resp.Rcode() == dns.RcodeNoError && len(rec.Resp.Question) == 1 {
+ 			// If it's a non-error response, we can fill the Answer
+ 			// section with downstream packets.
+ 

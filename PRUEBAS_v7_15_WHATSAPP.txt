@@ -1,0 +1,122 @@
+N3N3 v7.15 / WhatsApp v4.52 - 17/09/2026
+93 pruebas: 29 flujo de pagos + 4 configuración + 60 refresco/informe.
+SQLite temporal real; Mercado Pago, WhatsApp y cuentas Linux simulados.
+Sin cobros reales ni instalación en VPS remota.
+
+v715_payments.txt
+✔ captura: comprar → Alex → 7 días → Mercado Pago genera enlace con pesos (19.886ms)
+✔ moneda " Pesos " conserva importe y usa ARS (8.18816ms)
+✔ moneda "PESO ARGENTINO" conserva importe y usa ARS (5.937106ms)
+✔ moneda "pesos argentinos" conserva importe y usa ARS (6.814155ms)
+✔ moneda "AR$" conserva importe y usa ARS (6.747792ms)
+✔ moneda " ars " conserva importe y usa ARS (6.441384ms)
+✔ moneda "brl" conserva importe y usa BRL (5.915477ms)
+✔ moneda "UYU" conserva importe y usa UYU (4.803385ms)
+✔ moneda "USD" conserva importe y usa USD (4.4599ms)
+✔ compra automática en perfil hub (7.649954ms)
+✔ compra automática en perfil custom_file (6.239774ms)
+✔ compra automática en perfil app (5.114414ms)
+✔ plan 30 mantiene precio 4000 (4.191897ms)
+✔ plan 15 mantiene precio 3000 (4.959285ms)
+✔ transferencia con pesos admite comprobante sin consultar MP (3.863617ms)
+✔ link manual conserva autorización y no llama API (5.419537ms)
+✔ moneda desconocida informa configuración sin registrar ni cobrar (6.065509ms)
+✔ fallo de MP informa y permite reintentar sin crear cuenta (7.417323ms)
+✔ pago aprobado entrega una sola cuenta, consultando detalle (8.383094ms)
+✔ no entrega por pago incompatible {"status":"pending"} (8.263271ms)
+✔ no entrega por pago incompatible {"currency_id":"USD"} (4.052632ms)
+✔ no entrega por pago incompatible {"transaction_amount":1} (4.301646ms)
+✔ no entrega por pago incompatible {"collector_id":555} (4.001771ms)
+✔ no entrega por pago incompatible {"external_reference":"other-sale"} (4.588093ms)
+✔ no entrega por pago incompatible {"transaction_amount_refunded":1} (4.087934ms)
+✔ no entrega por pago incompatible {"live_mode":false} (5.306117ms)
+✔ detalle de pago incompatible impide entrega aunque búsqueda aprobara (6.291916ms)
+✔ créditos automáticos con pesos se acreditan una sola vez (8.669334ms)
+✔ renovación con pesos usa API y renueva sólo la cuenta del comprador (8.334392ms)
+ℹ tests 29
+ℹ suites 0
+ℹ pass 29
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 309.97561
+
+v715_currency_config.txt
+test_aliases_and_explicit_currencies (test_v715_whatsapp_currency_config.CurrencyConfig.test_aliases_and_explicit_currencies) ... ok
+test_invalid_currency_rejects_before_writing_any_config (test_v715_whatsapp_currency_config.CurrencyConfig.test_invalid_currency_rejects_before_writing_any_config) ... ok
+test_legacy_currency_persists_ars_with_prices_and_credentials_preserved (test_v715_whatsapp_currency_config.CurrencyConfig.test_legacy_currency_persists_ars_with_prices_and_credentials_preserved) ... ok
+test_profiles_keep_independent_prices_currency_and_token (test_v715_whatsapp_currency_config.CurrencyConfig.test_profiles_keep_independent_prices_currency_and_token) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.456s
+
+OK
+
+v715_refresh_report_final.txt
+test_actual_managed_process_environment_must_match_next_service_start (test_whatsapp_refresh_transaction.InstallerTests.test_actual_managed_process_environment_must_match_next_service_start) ... ok
+test_actual_managed_process_matching_environment_can_be_patched (test_whatsapp_refresh_transaction.InstallerTests.test_actual_managed_process_matching_environment_can_be_patched) ... ok
+test_conflicting_existing_auth_binding_is_preserved_and_refused (test_whatsapp_refresh_transaction.InstallerTests.test_conflicting_existing_auth_binding_is_preserved_and_refused) ... ok
+test_corrupt_backup_refused_before_any_file_restored (test_whatsapp_refresh_transaction.InstallerTests.test_corrupt_backup_refused_before_any_file_restored) ... ok
+test_environment_file_is_read_literally_never_executed (test_whatsapp_refresh_transaction.InstallerTests.test_environment_file_is_read_literally_never_executed) ... ok
+test_existing_safe_command_alias_remains_symlink (test_whatsapp_refresh_transaction.InstallerTests.test_existing_safe_command_alias_remains_symlink) ... ok
+test_idempotent_second_install_does_not_restart_or_make_backup (test_whatsapp_refresh_transaction.InstallerTests.test_idempotent_second_install_does_not_restart_or_make_backup) ... ok
+test_install_updates_only_existing_copies_and_runtime_and_preserves_inactive (test_whatsapp_refresh_transaction.InstallerTests.test_install_updates_only_existing_copies_and_runtime_and_preserves_inactive) ... ok
+test_invalid_bash_refused_before_backup (test_whatsapp_refresh_transaction.InstallerTests.test_invalid_bash_refused_before_backup) ... ok
+test_invalid_node_refused_before_backup (test_whatsapp_refresh_transaction.InstallerTests.test_invalid_node_refused_before_backup) ... ok
+test_known_current_runtime_without_binding_gets_own_existing_identity (test_whatsapp_refresh_transaction.InstallerTests.test_known_current_runtime_without_binding_gets_own_existing_identity) ... ok
+test_later_external_runtime_edit_is_not_overwritten_by_rollback (test_whatsapp_refresh_transaction.InstallerTests.test_later_external_runtime_edit_is_not_overwritten_by_rollback) ... ok
+test_legacy_auth_directory_override_keeps_legacy_client_id (test_whatsapp_refresh_transaction.InstallerTests.test_legacy_auth_directory_override_keeps_legacy_client_id) ... ok
+test_manifest_cannot_target_non_whatsapp_file (test_whatsapp_refresh_transaction.InstallerTests.test_manifest_cannot_target_non_whatsapp_file) ... ok
+test_matching_existing_binding_is_preserved_byte_for_byte_on_apply_and_rollback (test_whatsapp_refresh_transaction.InstallerTests.test_matching_existing_binding_is_preserved_byte_for_byte_on_apply_and_rollback) ... ok
+test_only_exact_previously_active_affected_units_restart (test_whatsapp_refresh_transaction.InstallerTests.test_only_exact_previously_active_affected_units_restart) ... ok
+test_partial_write_failure_rolls_back_without_restarting_unaffected_bot (test_whatsapp_refresh_transaction.InstallerTests.test_partial_write_failure_rolls_back_without_restarting_unaffected_bot) ... ok
+test_preserves_legacy_auth_when_profile_config_is_corrected (test_whatsapp_refresh_transaction.InstallerTests.test_preserves_legacy_auth_when_profile_config_is_corrected) ... ok
+test_read_only_check_leaves_all_bytes_and_services_unchanged (test_whatsapp_refresh_transaction.InstallerTests.test_read_only_check_leaves_all_bytes_and_services_unchanged) ... ok
+test_restart_failure_restores_every_original_and_restarts_old_runtime (test_whatsapp_refresh_transaction.InstallerTests.test_restart_failure_restores_every_original_and_restarts_old_runtime) ... ok
+test_rollback_never_reactivates_bot_operator_stopped_after_install (test_whatsapp_refresh_transaction.InstallerTests.test_rollback_never_reactivates_bot_operator_stopped_after_install) ... ok
+test_rollback_restart_failure_returns_to_current_patch_bytes (test_whatsapp_refresh_transaction.InstallerTests.test_rollback_restart_failure_returns_to_current_patch_bytes) ... ok
+test_rollback_restores_original_bytes_and_removes_only_created_bindings (test_whatsapp_refresh_transaction.InstallerTests.test_rollback_restores_original_bytes_and_removes_only_created_bindings) ... ok
+test_target_symlink_outside_allowlist_refused (test_whatsapp_refresh_transaction.InstallerTests.test_target_symlink_outside_allowlist_refused) ... ok
+test_two_active_profiles_with_shared_legacy_session_refused_read_only (test_whatsapp_refresh_transaction.InstallerTests.test_two_active_profiles_with_shared_legacy_session_refused_read_only) ... ok
+test_two_distinct_active_identities_restart_only_those_units (test_whatsapp_refresh_transaction.InstallerTests.test_two_distinct_active_identities_restart_only_those_units) ... ok
+test_unexpected_active_unit_runtime_refused (test_whatsapp_refresh_transaction.InstallerTests.test_unexpected_active_unit_runtime_refused) ... ok
+test_unmanaged_pm2_bot_refused_with_actionable_diagnostic (test_whatsapp_refresh_transaction.InstallerTests.test_unmanaged_pm2_bot_refused_with_actionable_diagnostic) ... ok
+test_unquoted_or_mismatched_jsbot_refused (test_whatsapp_refresh_transaction.InstallerTests.test_unquoted_or_mismatched_jsbot_refused) ... ok
+test_unrelated_pm2_or_telegram_units_are_never_queried_or_changed (test_whatsapp_refresh_transaction.InstallerTests.test_unrelated_pm2_or_telegram_units_are_never_queried_or_changed) ... ok
+test_usrmerge_bin_directory_supported (test_whatsapp_refresh_transaction.InstallerTests.test_usrmerge_bin_directory_supported) ... ok
+test_procfs_recognizes_exact_managed_and_unmanaged_instances (test_whatsapp_refresh_transaction.ProcessProbeTests.test_procfs_recognizes_exact_managed_and_unmanaged_instances) ... ok
+test_early_bridge_impact_failure_never_opens_menu_or_claims_success (test_v710_whatsapp_refresh_hooks.FullUpdateResult.test_early_bridge_impact_failure_never_opens_menu_or_claims_success) ... ok
+test_early_bridge_success_keeps_report_visible_until_exit (test_v710_whatsapp_refresh_hooks.FullUpdateResult.test_early_bridge_success_keeps_report_visible_until_exit) ... ok
+test_fallback_bridge_cannot_mask_remaining_impact_failure (test_v710_whatsapp_refresh_hooks.FullUpdateResult.test_fallback_bridge_cannot_mask_remaining_impact_failure) ... ok
+test_installer_failure_is_not_hidden_by_printf_pipeline (test_v710_whatsapp_refresh_hooks.FullUpdateResult.test_installer_failure_is_not_hidden_by_printf_pipeline) ... ok
+test_manual_and_auto_impact_failure_persists_through_final_output (test_v710_whatsapp_refresh_hooks.FullUpdateResult.test_manual_and_auto_impact_failure_persists_through_final_output) ... ok
+test_successful_manual_and_auto_updates_still_report_verified_success (test_v710_whatsapp_refresh_hooks.FullUpdateResult.test_successful_manual_and_auto_updates_still_report_verified_success) ... ok
+test_absent_bot_skips_all_dependency_and_service_checks (test_v710_whatsapp_refresh_hooks.WhatsAppIntegration.test_absent_bot_skips_all_dependency_and_service_checks) ... ok
+test_active_runtime_restart_preserves_auth_identity (test_v710_whatsapp_refresh_hooks.WhatsAppIntegration.test_active_runtime_restart_preserves_auth_identity) ... ok
+test_both_auto_hooks_propagate_refresh_failure (test_v710_whatsapp_refresh_hooks.WhatsAppIntegration.test_both_auto_hooks_propagate_refresh_failure) ... ok
+test_checker_and_fallback_require_new_modules_and_report_effective_runtime (test_v710_whatsapp_refresh_hooks.WhatsAppIntegration.test_checker_and_fallback_require_new_modules_and_report_effective_runtime) ... ok
+test_downloaded_files_extract_exact_quoted_runtime (test_v710_whatsapp_refresh_hooks.WhatsAppIntegration.test_downloaded_files_extract_exact_quoted_runtime) ... ok
+test_effective_status_detects_old_runtime_read_only (test_v710_whatsapp_refresh_hooks.WhatsAppIntegration.test_effective_status_detects_old_runtime_read_only) ... ok
+test_full_installer_downloads_refresh_helper_before_autoimpact (test_v710_whatsapp_refresh_hooks.WhatsAppIntegration.test_full_installer_downloads_refresh_helper_before_autoimpact) ... ok
+test_incomplete_module_download_fails_before_any_service_change (test_v710_whatsapp_refresh_hooks.WhatsAppIntegration.test_incomplete_module_download_fails_before_any_service_change) ... ok
+test_normal_update_refreshes_runtime_preserves_inactive_then_is_idempotent (test_v710_whatsapp_refresh_hooks.WhatsAppIntegration.test_normal_update_refreshes_runtime_preserves_inactive_then_is_idempotent) ... ok
+test_packaged_helpers_are_identical (test_v710_whatsapp_refresh_hooks.WhatsAppIntegration.test_packaged_helpers_are_identical) ... ok
+test_absent_optional_instances_are_not_errors (test_v713_update_report.ImpactReport.test_absent_optional_instances_are_not_errors) ... ok
+test_all_delivered_checker_copies_are_identical (test_v713_update_report.ImpactReport.test_all_delivered_checker_copies_are_identical) ... ok
+test_automatic_report_contains_every_module_and_runtime (test_v713_update_report.ImpactReport.test_automatic_report_contains_every_module_and_runtime) ... ok
+test_incomplete_saved_report_is_never_success (test_v713_update_report.ImpactReport.test_incomplete_saved_report_is_never_success) ... ok
+test_live_verification_does_not_rewrite_installed_version (test_v713_update_report.ImpactReport.test_live_verification_does_not_rewrite_installed_version) ... ok
+test_missing_module_is_named_and_report_is_complete (test_v713_update_report.ImpactReport.test_missing_module_is_named_and_report_is_complete) ... ok
+test_pending_component_does_not_truncate_following_improvements (test_v713_update_report.ImpactReport.test_pending_component_does_not_truncate_following_improvements) ... ok
+test_remote_fallback_continues_after_old_cache_with_same_marker (test_v713_update_report.ImpactReport.test_remote_fallback_continues_after_old_cache_with_same_marker) ... ok
+test_same_marker_with_wrong_whatsapp_bytes_is_rejected (test_v713_update_report.ImpactReport.test_same_marker_with_wrong_whatsapp_bytes_is_rejected) ... ok
+test_saved_report_fits_piped_mobile_terminal_and_keeps_all_rows (test_v713_update_report.ImpactReport.test_saved_report_fits_piped_mobile_terminal_and_keeps_all_rows) ... ok
+test_backup_never_overwrites_later_custom_change (test_v713_update_report.ProfileRecovery.test_backup_never_overwrites_later_custom_change) ... ok
+test_proven_legacy_damage_recovers_from_backup (test_v713_update_report.ProfileRecovery.test_proven_legacy_damage_recovers_from_backup) ... ok
+
+----------------------------------------------------------------------
+Ran 60 tests in 6.195s
+
+OK
+

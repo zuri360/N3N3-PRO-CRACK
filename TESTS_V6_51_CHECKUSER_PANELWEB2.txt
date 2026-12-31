@@ -1,0 +1,22 @@
+N3N3-1A-PR0 — PRUEBAS CHECKUSER PANELWEB2 v6.51
+
+[OK] Modulos/checkuser_panelweb2 validado con bash -n
+[OK] Modulos/menu_checkuser validado con bash -n
+[OK] Install/list validado con bash -n
+[OK] Python embebido extraído y validado con py_compile
+[OK] Prueba local real en puerto alternativo: /count respondió ONLINE
+[OK] Prueba local real: /check/root?deviceId=TEST devolvió los cinco campos obligatorios
+[OK] Respuesta numérica correcta para conexiones, límite y días
+[OK] Servicio configurado para escuchar en 0.0.0.0
+[OK] Apertura TCP incluida para UFW e iptables
+[OK] Preservación del servicio añadida al actualizador
+
+Campos obligatorios comprobados:
+- username
+- count_connections
+- limit_connections
+- expiration_date
+- expiration_days
+
+La prueba pública final debe hacerse desde el botón Testar del PanelWEB2, porque un firewall
+del proveedor puede bloquear 2052 aunque la prueba local de la VPS sea correcta.

@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+# NNCORE_RUNTIME_V739 Modulos/n3n3_release_guard
+if [[ "$BASH_SOURCE" != "$0" ]]; then
+  declare -p _NNCORE_LIB_SOURCES 2>/dev/null | grep -q "^declare -[a-zA-Z]*A[a-zA-Z]* " || { echo "[NNCore] Biblioteca fuera del runtime" >&2; return 70; }
+  [[ -v _NNCORE_LIB_SOURCES["Modulos/n3n3_release_guard"] ]] || { echo "[NNCore] Biblioteca fuera del runtime" >&2; return 70; }
+  eval "${_NNCORE_LIB_SOURCES["Modulos/n3n3_release_guard"]}"
+else
+  exec "${_NNCORE_EXE:-/usr/local/bin/n3n3-core}" run "Modulos/n3n3_release_guard" --as "$0" -- "$@"
+fi
+
+# N3N3_SIGNED_DOWNLOAD_V738

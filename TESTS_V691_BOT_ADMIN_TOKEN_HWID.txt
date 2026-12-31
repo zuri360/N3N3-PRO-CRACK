@@ -1,0 +1,20 @@
+N3N3-IA-PRO v6.91 — PRUEBAS BOT ADMIN TOKEN/HWID
+
+- Sintaxis Bash bot_admin_vps: OK.
+- Sintaxis Bash usuarios_token_hwid: OK.
+- Sintaxis Python embebido del Bot Admin: OK.
+- Comandos /token y /hwid presentes: OK.
+- Submenú TOKEN/HWID y ocho acciones presentes: OK.
+- Backend local sin shell=True para TOKEN/HWID: OK.
+- Validación TOKEN 3..64: OK.
+- Validación HWID clásico 3..32: OK.
+- Validación HWID HTTP Custom 33..128: OK.
+- Clave única TOKEN reutilizada: OK.
+- Doble confirmación para eliminar: OK.
+- Bloqueo de escrituras concurrentes: OK.
+- Alta simulada TOKEN con clave única: OK.
+- Alta simulada HWID clásico: OK.
+- Alta simulada HWID HTTP Custom de 64 caracteres: OK.
+- Listado, consulta, renovación, bloqueo/desbloqueo y baja: OK.
+- Regeneración no interactiva del bot instalado (`--refresh`): OK.
+- Funciones SSH comunes preservadas: OK.

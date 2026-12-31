@@ -1,0 +1,11 @@
+N3N3-IA-PRO v7.03 — PRUEBAS SEGURIDAD IA EN MENU PRINCIPAL
+
+[OK] menu y Modulos/menu permanecen idénticos.
+[OK] Bash válido en menu, Modulos/menu y Modulos/modo_conexion.
+[OK] [24] aparece debajo de [22] dentro de CONFIGURACIONES.
+[OK] [24] abre el módulo ddos / Seguridad IA.
+[OK] [23] AUTORIZAR VENTAS conserva su numeración y comportamiento.
+[OK] [06] del submenú Seguridad continúa disponible como acceso alternativo.
+[OK] Etiqueta corta compatible con la celda mínima de dos columnas.
+[OK] El estado (activo/inactivo) se obtiene del motor ya existente.
+

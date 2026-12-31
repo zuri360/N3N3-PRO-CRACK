@@ -1,0 +1,18 @@
+PARCHE N3N3-IA-PRO v7.04 -> v7.05
+====================================
+
+Este parche compacta el bloque CONFIGURACIONES:
+
+  [00] SALIR DEL MENU               [24] SEG IA / ANTI-ATAQUE
+
+Si hay ventas pendientes, [23] AUTORIZAR VENTAS conserva su fila propia.
+
+Instalación:
+
+  unzip PARCHE_N3N3_v7_05_DESDE_v7_04_MENU_CONFIG_COMPACTO.zip
+  cd N3N3_v7_05_patch
+  bash update_n3n3.sh
+
+El parche crea un respaldo en /var/backups, conserva todos los datos y no
+reinicia servicios. Salí y volvé a abrir el menú al finalizar.
+

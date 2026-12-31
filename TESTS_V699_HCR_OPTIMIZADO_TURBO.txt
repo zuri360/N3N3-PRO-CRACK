@@ -1,0 +1,21 @@
+N3N3-IA-PRO v6.99 - BHTTP Custom/HCR
+
+COMPROBADO
+- Sintaxis Bash correcta en todas las copias del modulo.
+- El selector contiene solamente OPTIMIZADO y TURBO.
+- Instalacion nueva: OPTIMIZADO = plain/4000/3s/8192/512/256.
+- OPTIMIZADO: stats off, LimitNOFILE 1048576 y sin MemoryMax explicito.
+- TURBO permanece exacto: plain/2048/3s/8192/1000/1000/stats 15s.
+- TURBO: LimitNOFILE 65535 y MemoryMax 1G.
+- EQUILIBRADO anterior 4000/5s/2048/32/16 se conserva sin modificar.
+- La unidad mantiene Restart=always, StartLimitIntervalSec=0 y auto-start.
+- La marca del modulo y los validadores coincide en
+  N3N3_BHTTP_CUSTOM_OPTIMIZED_TURBO_V699.
+- Binario HCR v0.0.3 Patch 1 sin cambios, SHA-256:
+  68a66ed49750965680315a60ce05260cdbb77c2b86b3a80938844cb4855fa085
+- Binario real iniciado con OPTIMIZADO y estable con 256 sockets TCP de prueba.
+
+PENDIENTE DE CAMPO
+- Comparar OPTIMIZADO y TURBO en la misma VPS, aplicacion, red Claro y
+  servidor Speedtest durante al menos 10 minutos.
+- Confirmar Mbps, navegacion sostenida y NRestarts=0 con usuarios reales.

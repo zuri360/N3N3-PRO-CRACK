@@ -1,0 +1,17 @@
+N3N3-IA-PRO v7.04 — RESULTADO BOT ADMIN VPS MULTIADMIN
+
+[OK] Sintaxis Bash del módulo bot_admin_vps.
+[OK] Render y compilación del Python generado.
+[OK] Migración compatible: BOT_ADMIN_ID existente queda como propietario.
+[OK] /id informa el ID a una cuenta todavía no autorizada.
+[OK] El propietario autoriza y revoca administradores secundarios.
+[OK] Un secundario no puede agregar ni quitar otros administradores.
+[OK] Los secundarios autorizados conservan acceso a SSH, TOKEN y HWID.
+[OK] El propietario no puede eliminarse accidentalmente.
+[OK] Alta y baja tienen efecto inmediato sin reiniciar el bot.
+[OK] Lista persistente con permisos 0600 y auditoría de acciones.
+[OK] Los comandos /token y /hwid existentes siguen presentes.
+
+Prueba automatizada: tests/test_v704_bot_admin_multiadmin.py
+Resultado esperado: V704_BOT_ADMIN_MULTIADMIN_OK
+

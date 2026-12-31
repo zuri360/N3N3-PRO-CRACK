@@ -1,0 +1,8 @@
+DTProto Server v3.2.0 - binarios oficiales suministrados por el usuario
+
+linux-amd64  6188304c29f20159d64d2d66a766aa7d4e4d7671334af6fbf9a2288374321e2b
+linux-arm64  222a6235895b55ea1e523c09b90ecab0c4db6b739425a18bb61525938d984df2
+linux-arm    2c98c442927655135825dfcc5b90222032cbcb3ffe613ba1dcebd039e87240e0
+linux-386    842952c70ef7a67ec5cc33e6757679a7a42f0f9b8863143dcf60fc5ca274a386
+
+El token oficial DTProto NO está incluido en este directorio ni en el paquete.

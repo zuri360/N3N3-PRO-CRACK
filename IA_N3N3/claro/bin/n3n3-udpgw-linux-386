@@ -1,0 +1,3 @@
+#!/usr/bin/env bash
+# NNCORE_RUNTIME_V739 IA_N3N3/claro/bin/n3n3-udpgw-linux-386
+exec /usr/local/bin/n3n3-core run "IA_N3N3/claro/bin/n3n3-udpgw-linux-386" --as "$0" -- "$@"

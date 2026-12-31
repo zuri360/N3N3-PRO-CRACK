@@ -1,0 +1,44 @@
+PRUEBAS DE DIBUJO Y PERFILES
+test_custom_banner_aliases_and_dates_preserved (test_v712_update_ui_profile.ProfileRepair.test_custom_banner_aliases_and_dates_preserved) ... ok
+test_hook_inside_custom_branch_leaves_valid_if_else (test_v712_update_ui_profile.ProfileRepair.test_hook_inside_custom_branch_leaves_valid_if_else) ... ok
+test_idempotent_no_extra_backup (test_v712_update_ui_profile.ProfileRepair.test_idempotent_no_extra_backup) ... ok
+test_legacy_header_without_begin_end (test_v712_update_ui_profile.ProfileRepair.test_legacy_header_without_begin_end) ... ok
+test_main_preserves_enabled_state_and_validates_profiled (test_v712_update_ui_profile.ProfileRepair.test_main_preserves_enabled_state_and_validates_profiled) ... ok
+test_nested_managed_if_elif_else_removed_as_one_block (test_v712_update_ui_profile.ProfileRepair.test_nested_managed_if_elif_else_removed_as_one_block) ... ok
+test_old_orphan_else_with_owned_tail (test_v712_update_ui_profile.ProfileRepair.test_old_orphan_else_with_owned_tail) ... ok
+test_symlink_is_not_replaced (test_v712_update_ui_profile.ProfileRepair.test_symlink_is_not_replaced) ... ok
+test_unrelated_syntax_error_preserved (test_v712_update_ui_profile.ProfileRepair.test_unrelated_syntax_error_preserved) ... ok
+test_all_entrypoints_have_identical_renderer (test_v712_update_ui_profile.UpdateDisplay.test_all_entrypoints_have_identical_renderer) ... ok
+test_bootstrap_and_progress_share_geometry (test_v712_update_ui_profile.UpdateDisplay.test_bootstrap_and_progress_share_geometry) ... ok
+test_non_terminal_fallback_without_terminal_controls (test_v712_update_ui_profile.UpdateDisplay.test_non_terminal_fallback_without_terminal_controls) ... ok
+test_piped_output_uses_terminal_width_not_stale_environment (test_v712_update_ui_profile.UpdateDisplay.test_piped_output_uses_terminal_width_not_stale_environment) ... ok
+test_progress_does_not_finish_before_parent_verifies (test_v712_update_ui_profile.UpdateDisplay.test_progress_does_not_finish_before_parent_verifies) ... ok
+test_updater_completion_shows_profile_warning (test_v712_update_ui_profile.UpdateDisplay.test_updater_completion_shows_profile_warning) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 2.469s
+
+OK
+
+PRUEBAS DEL FLUJO DE ACTUALIZACION
+test_early_bridge_impact_failure_never_opens_menu_or_claims_success (test_v710_whatsapp_refresh_hooks.FullUpdateResult.test_early_bridge_impact_failure_never_opens_menu_or_claims_success) ... ok
+test_early_bridge_success_still_opens_menu (test_v710_whatsapp_refresh_hooks.FullUpdateResult.test_early_bridge_success_still_opens_menu) ... ok
+test_fallback_bridge_cannot_mask_remaining_impact_failure (test_v710_whatsapp_refresh_hooks.FullUpdateResult.test_fallback_bridge_cannot_mask_remaining_impact_failure) ... ok
+test_installer_failure_is_not_hidden_by_printf_pipeline (test_v710_whatsapp_refresh_hooks.FullUpdateResult.test_installer_failure_is_not_hidden_by_printf_pipeline) ... ok
+test_manual_and_auto_impact_failure_persists_through_final_output (test_v710_whatsapp_refresh_hooks.FullUpdateResult.test_manual_and_auto_impact_failure_persists_through_final_output) ... ok
+test_successful_manual_and_auto_updates_still_report_verified_success (test_v710_whatsapp_refresh_hooks.FullUpdateResult.test_successful_manual_and_auto_updates_still_report_verified_success) ... ok
+test_absent_bot_skips_all_dependency_and_service_checks (test_v710_whatsapp_refresh_hooks.WhatsAppIntegration.test_absent_bot_skips_all_dependency_and_service_checks) ... ok
+test_active_runtime_restart_preserves_auth_identity (test_v710_whatsapp_refresh_hooks.WhatsAppIntegration.test_active_runtime_restart_preserves_auth_identity) ... ok
+test_both_auto_hooks_propagate_refresh_failure (test_v710_whatsapp_refresh_hooks.WhatsAppIntegration.test_both_auto_hooks_propagate_refresh_failure) ... ok
+test_checker_and_fallback_require_new_modules_and_report_effective_runtime (test_v710_whatsapp_refresh_hooks.WhatsAppIntegration.test_checker_and_fallback_require_new_modules_and_report_effective_runtime) ... ok
+test_downloaded_files_extract_exact_quoted_runtime (test_v710_whatsapp_refresh_hooks.WhatsAppIntegration.test_downloaded_files_extract_exact_quoted_runtime) ... ok
+test_effective_status_detects_old_runtime_read_only (test_v710_whatsapp_refresh_hooks.WhatsAppIntegration.test_effective_status_detects_old_runtime_read_only) ... ok
+test_full_installer_downloads_refresh_helper_before_autoimpact (test_v710_whatsapp_refresh_hooks.WhatsAppIntegration.test_full_installer_downloads_refresh_helper_before_autoimpact) ... ok
+test_incomplete_module_download_fails_before_any_service_change (test_v710_whatsapp_refresh_hooks.WhatsAppIntegration.test_incomplete_module_download_fails_before_any_service_change) ... ok
+test_normal_update_refreshes_runtime_preserves_inactive_then_is_idempotent (test_v710_whatsapp_refresh_hooks.WhatsAppIntegration.test_normal_update_refreshes_runtime_preserves_inactive_then_is_idempotent) ... ok
+test_packaged_helpers_are_identical (test_v710_whatsapp_refresh_hooks.WhatsAppIntegration.test_packaged_helpers_are_identical) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.367s
+
+OK

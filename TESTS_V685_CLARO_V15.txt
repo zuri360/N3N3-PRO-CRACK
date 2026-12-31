@@ -1,0 +1,24 @@
+N3N3-IA-PRO v6.86 / Manager v3.22 / N3N3-CLARO-PRO v1.5
+Fecha UTC: 2026-08-25
+
+Fallo real
+- VPN conectaba y comenzaba a rutear.
+- Un segundo después: SSH encerrado: Remote sent corrupt MAC.
+- Causa: descarga concurrente asociaba bytes a secuencias según carrera de red.
+
+Prueba de estrés dirigida
+- 32 ventanas batch simultáneas.
+- Inicio deliberado en orden inverso: 248, 240 ... 8, 0.
+- Payload SSH determinista: 24.000 bytes.
+- Reconstrucción final byte por byte: idéntica.
+- Resultado: BHTTP_V15_STREAM_ORDER_OK.
+
+También verificado
+- BHP1 modos 0/1/2/3/4.
+- MODE_DOWNLOAD 11.259 bytes.
+- MODE_UPLOAD 32.768 bytes con 16 slots.
+- Registro, upload fuera de orden, batch, ACK y stream SSH.
+- Compilación linux amd64/386/arm/arm64.
+- Sintaxis Bash y validador general.
+
+Pendiente: prueba final Android/VPS con navegación sostenida.

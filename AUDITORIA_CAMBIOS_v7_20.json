@@ -1,0 +1,38 @@
+{
+  "missing_original_files": [],
+  "functional_changes": [
+    "attscript",
+    "open.py",
+    "n3n3_update_impact_check",
+    "menu",
+    "Modulos/attscript",
+    "Modulos/n3n3_update_impact_check",
+    "Modulos/ackclear",
+    "Modulos/mantenimiento",
+    "Modulos/optimizar_vps",
+    "Modulos/menu",
+    "Install/list",
+    "script/arm64/Plus",
+    "script/64/Plus"
+  ],
+  "version_only_changes": [
+    "N3N3-PRO",
+    "versao",
+    "diagnostico_actualizacion.sh",
+    "VERSION",
+    "N3N3_LOCAL_IMPACT_V552.sh",
+    "puente",
+    "compile.sh",
+    "ssh-plus",
+    "server.key",
+    "Sistema/versao",
+    "Modulos/n3n3_license_client",
+    "Modulos/conexion_manager",
+    "Modulos/versao",
+    "Modulos/protocolo_claro",
+    "Modulos/puente",
+    "script/install",
+    "Install/versao"
+  ],
+  "unexpected_changes": []
+}

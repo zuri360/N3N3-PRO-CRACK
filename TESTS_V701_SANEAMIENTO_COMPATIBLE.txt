@@ -1,0 +1,26 @@
+N3N3-IA-PRO v7.01 — PRUEBAS FOCALES
+
+- Sintaxis Bash de módulos modificados: OK.
+- BotPro: token literal ausente; entorno válido aceptado; archivo root:0600
+  aceptado; archivo con permisos inseguros y token inválido rechazados.
+- TOKEN: fresh install sin clave de fábrica; claves de 4 a 64 caracteres
+  permitidos aceptadas; configuración local con modo 0600.
+- Migración: clave legacy válida conservada antes de reemplazar el módulo;
+  token.conf existente preservado; instalación limpia sin token.conf nuevo.
+- Bot SSH: contraseña de prueba aleatoria de 16 caracteres, sin valor fijo.
+- TLS legacy: assets compartidos ausentes; certificado existente preservado;
+  no hay descarga remota de certificado/clave.
+- Backups ADMRufu: sin contraseña fija; clave por entorno, archivo root:0600 o
+  solicitud interactiva; compatibilidad AES y AES/MD5 conservada.
+- Marcadores legacy con nombre server.key/server.pub y copias sin uso: ausentes.
+- ELF heredado `install`, corrupto y no referenciado: ausente.
+- Copias BadVPN con nombres README y update_manifest raíz malformado: ausentes;
+  binarios canónicos y `Install/update_manifest` conservados.
+- Install/list: sintaxis OK, `exit 0` final y sin instrucciones inalcanzables;
+  copia local de conexao_legacy conservada antes del cierre.
+- version_info, versao, version y /home/sshplus: v7.01 normalizada.
+- Install/update_manifest: módulos v7.01 incluidos, sin faltantes ni duplicados.
+- Versiones: VERSION, versao, Modulos/versao, Install/versao y Sistema/versao
+  coinciden en v7.01 N3N3-1A-PR0-CODE.
+- Parser Install/list: v7.01, V7.01 y V-7.01 normalizan correctamente; una
+  fuente vacía o v7.00 escribe v7.01 exacta.

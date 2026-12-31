@@ -1,0 +1,67 @@
+N3N3 v7.18 / Manager v3.66 - Pruebas aisladas de listas
+Cuentas y claves sintéticas. Sin instalación ni comandos de escritura sobre cuentas reales.
+
+test_general_launcher_propagates_renderer_failure (test_v718_list_entrypoints.EntrypointTests.test_general_launcher_propagates_renderer_failure) ... ok
+test_general_launcher_uses_adjacent_helper_with_general_mode (test_v718_list_entrypoints.EntrypointTests.test_general_launcher_uses_adjacent_helper_with_general_mode) ... ok
+test_picker_aborts_without_consuming_selection_when_renderer_fails (test_v718_list_entrypoints.EntrypointTests.test_picker_aborts_without_consuming_selection_when_renderer_fails) ... ok
+test_picker_number_selects_same_account_as_displayed (test_v718_list_entrypoints.EntrypointTests.test_picker_number_selects_same_account_as_displayed) ... ok
+test_plain_token_list_has_one_frame_and_one_pause (test_v718_list_entrypoints.EntrypointTests.test_plain_token_list_has_one_frame_and_one_pause) ... ok
+test_token_table_passes_explicit_list_in_original_order (test_v718_list_entrypoints.EntrypointTests.test_token_table_passes_explicit_list_in_original_order) ... ok
+test_token_table_propagates_renderer_failure (test_v718_list_entrypoints.EntrypointTests.test_token_table_propagates_renderer_failure) ... ok
+test_calendar_days_do_not_lose_an_extra_day_at_noon (test_v718_user_lists.LayoutAndStatusTests.test_calendar_days_do_not_lose_an_extra_day_at_noon) ... ok
+test_colour_and_plain_views_have_same_visible_content (test_v718_user_lists.LayoutAndStatusTests.test_colour_and_plain_views_have_same_visible_content) ... ok
+test_exp_directory_layout_does_not_break_the_list (test_v718_user_lists.LayoutAndStatusTests.test_exp_directory_layout_does_not_break_the_list) ... ok
+test_expired_account_is_not_labelled_as_an_active_service (test_v718_user_lists.LayoutAndStatusTests.test_expired_account_is_not_labelled_as_an_active_service) ... ok
+test_expiry_is_identical_in_general_and_token_views (test_v718_user_lists.LayoutAndStatusTests.test_expiry_is_identical_in_general_and_token_views) ... ok
+test_long_hwid_is_complete_at_mobile_and_desktop_widths (test_v718_user_lists.LayoutAndStatusTests.test_long_hwid_is_complete_at_mobile_and_desktop_widths) ... ok
+test_missing_linux_expiry_uses_explicitly_labelled_metadata_backup (test_v718_user_lists.LayoutAndStatusTests.test_missing_linux_expiry_uses_explicitly_labelled_metadata_backup) ... ok
+test_password_lock_and_administrative_lock_are_displayed (test_v718_user_lists.LayoutAndStatusTests.test_password_lock_and_administrative_lock_are_displayed) ... ok
+test_regular_last_day_expired_no_date_and_unknown_are_distinct (test_v718_user_lists.LayoutAndStatusTests.test_regular_last_day_expired_no_date_and_unknown_are_distinct) ... ok
+test_render_does_not_modify_collected_accounts (test_v718_user_lists.LayoutAndStatusTests.test_render_does_not_modify_collected_accounts) ... ok
+test_reseller_branding_is_retained (test_v718_user_lists.LayoutAndStatusTests.test_reseller_branding_is_retained) ... ok
+test_summary_counts_actual_expiry_and_account_types (test_v718_user_lists.LayoutAndStatusTests.test_summary_counts_actual_expiry_and_account_types) ... ok
+test_terminal_control_sequences_in_alias_do_not_execute (test_v718_user_lists.LayoutAndStatusTests.test_terminal_control_sequences_in_alias_do_not_execute) ... ok
+test_unicode_alias_wraps_without_loss_or_border_overflow (test_v718_user_lists.LayoutAndStatusTests.test_unicode_alias_wraps_without_loss_or_border_overflow) ... ok
+test_v2ray_and_financial_summary_are_preserved (test_v718_user_lists.LayoutAndStatusTests.test_v2ray_and_financial_summary_are_preserved) ... ok
+test_visible_width_handles_combining_characters_flags_and_emoji (test_v718_user_lists.LayoutAndStatusTests.test_visible_width_handles_combining_characters_flags_and_emoji) ... ok
+test_width_fallback_respects_narrow_terminal_even_with_locked_style (test_v718_user_lists.LayoutAndStatusTests.test_width_fallback_respects_narrow_terminal_even_with_locked_style) ... ok
+test_empty_alias_does_not_reclassify_token_as_ssh (test_v718_user_lists.PrivacyAndCollectionTests.test_empty_alias_does_not_reclassify_token_as_ssh) ... ok
+test_general_shows_alias_and_code_instead_of_shared_password (test_v718_user_lists.PrivacyAndCollectionTests.test_general_shows_alias_and_code_instead_of_shared_password) ... ok
+test_list_modes_exclude_system_users_and_keep_correct_scope (test_v718_user_lists.PrivacyAndCollectionTests.test_list_modes_exclude_system_users_and_keep_correct_scope) ... ok
+test_listing_is_read_only_and_creates_no_credential_snapshots (test_v718_user_lists.PrivacyAndCollectionTests.test_listing_is_read_only_and_creates_no_credential_snapshots) ... ok
+test_missing_type_metadata_does_not_read_ambiguous_passwords (test_v718_user_lists.PrivacyAndCollectionTests.test_missing_type_metadata_does_not_read_ambiguous_passwords) ... ok
+test_private_credentials_are_never_opened_in_either_list (test_v718_user_lists.PrivacyAndCollectionTests.test_private_credentials_are_never_opened_in_either_list) ... ok
+test_selected_users_preserve_exact_picker_order (test_v718_user_lists.PrivacyAndCollectionTests.test_selected_users_preserve_exact_picker_order) ... ok
+test_stale_typed_database_rows_do_not_create_phantom_users (test_v718_user_lists.PrivacyAndCollectionTests.test_stale_typed_database_rows_do_not_create_phantom_users) ... ok
+test_type_databases_identify_accounts_when_gecos_has_no_type (test_v718_user_lists.PrivacyAndCollectionTests.test_type_databases_identify_accounts_when_gecos_has_no_type) ... ok
+test_unreadable_type_metadata_fails_closed_for_ambiguous_accounts (test_v718_user_lists.PrivacyAndCollectionTests.test_unreadable_type_metadata_fails_closed_for_ambiguous_accounts) ... ok
+test_users_stdin_cli_preserves_the_supplied_order (test_v718_user_lists.PrivacyAndCollectionTests.test_users_stdin_cli_preserves_the_supplied_order) ... ok
+test_vanished_selected_user_keeps_its_number (test_v718_user_lists.PrivacyAndCollectionTests.test_vanished_selected_user_keeps_its_number) ... ok
+
+----------------------------------------------------------------------
+Ran 36 tests in 1.298s
+
+OK
+
+test_invalid_renew_limit_fails_before_changing_expiry (test_v716_app_config_accounts.AccountAPI.test_invalid_renew_limit_fails_before_changing_expiry) ... ok
+test_long_hwid_fallback_preserves_exact_identifier (test_v716_app_config_accounts.AccountAPI.test_long_hwid_fallback_preserves_exact_identifier) ... ok
+test_long_token_fallback_preserves_token_type_and_key (test_v716_app_config_accounts.AccountAPI.test_long_token_fallback_preserves_token_type_and_key) ... ok
+test_renew_optional_limit_updates_both_databases_and_legacy_keeps_it (test_v716_app_config_accounts.AccountAPI.test_renew_optional_limit_updates_both_databases_and_legacy_keeps_it) ... ok
+test_token_classic_uses_configured_key_and_registers_both_databases (test_v716_app_config_accounts.AccountAPI.test_token_classic_uses_configured_key_and_registers_both_databases) ... ok
+test_default_guide_keeps_full_text_and_placeholder (test_v716_app_config_accounts.AppConfig.test_default_guide_keeps_full_text_and_placeholder) ... ok
+test_invalid_mode_preserves_previous_configuration (test_v716_app_config_accounts.AppConfig.test_invalid_mode_preserves_previous_configuration) ... ok
+test_modes_are_saved_per_profile_with_separate_guides (test_v716_app_config_accounts.AppConfig.test_modes_are_saved_per_profile_with_separate_guides) ... ok
+test_selector_saves_requested_mode_and_renders_placeholder (test_v716_app_config_accounts.AppConfig.test_selector_saves_requested_mode_and_renders_placeholder) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 1.311s
+
+OK
+
+Sintaxis Bash OK: Install/list, Modulos/attscript, Modulos/conexion_manager, Modulos/import_multi_script_backup, Modulos/infousers, Modulos/menu, Modulos/n3n3_license_client, Modulos/n3n3_update_impact_check, Modulos/protocolo_claro, Modulos/puente, Modulos/usuarios_token_hwid, N3N3-PRO, N3N3_LOCAL_IMPACT_V552.sh, attscript, compile.sh, menu, n3n3_update_impact_check, open.py, puente, script/64/Plus, script/arm64/Plus, script/install, ssh-plus
+Sintaxis del módulo nuevo: compatible con Python 3.7.
+
+Copias de menú, actualizador e informe de impacto: idénticas.
+Revisión visual: 100 y 40 columnas, con datos sintéticos; pruebas de ancho: 28 a 120 columnas.
+Total: 45 pruebas dinámicas aprobadas (36 nuevas + 9 de cuentas/configuración existentes).
+Pendiente: comprobar aspecto en terminal y metadatos de VPS real.

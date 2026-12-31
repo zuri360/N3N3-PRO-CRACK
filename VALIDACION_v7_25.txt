@@ -1,0 +1,38 @@
+VALIDACION N3N3 v7.25 / MANAGER v3.74
+Base: N3N3 v7.24 / Manager v3.73.
+Pruebas de regresión: 364. Fallos: 0. Errores: 0. Omitidas: 0.
+Pruebas específicas nuevas: 36.
+Recolector de cuentas, identidades, fechas, límites y sesiones: AST idéntico.
+Vista dedicada TOKEN/HWID: AST idéntico (solo renombrada internamente).
+Archivos de sesiones/limitador/CheckUser/bots/protocolos: comparación byte a byte.
+Lógica Speedtest de los instaladores: idéntica; solo versión y payload de lista.
+Tres Install/list embebidos: idénticos al archivo distribuido.
+Vistas general/online: cuatro/tres filas para SSH con valores normales; máximo 72 columnas.
+Claves, códigos, alias y números largos: sin truncado, ancho 12–180 probado.
+Sintaxis: Bash -n y Python 3.7 AST, según archivo.
+No se accedió a una VPS ni se publicó/instaló esta versión.
+El informe de distribución final se entrega aparte, después de cerrar los ZIP.
+
+Install/list : bash -n OK
+Modulos/attscript : bash -n OK
+Modulos/conexion_manager : bash -n OK
+Modulos/menu : bash -n OK
+Modulos/n3n3_license_client : bash -n OK
+Modulos/n3n3_update_impact_check : bash -n OK
+Modulos/n3n3_user_list.py : Python 3.7 AST OK
+Modulos/n3n3_vps_lite : Python 3.7 AST OK
+Modulos/puente : bash -n OK
+Modulos/sshmonitor : bash -n OK
+N3N3-PRO : bash -n OK
+attscript : bash -n OK
+compile.sh : bash -n OK
+menu : bash -n OK
+n3n3_update_impact_check : bash -n OK
+open.py : bash -n OK
+puente : bash -n OK
+script/64/Plus : bash -n OK
+script/arm64/Plus : bash -n OK
+script/install : bash -n OK
+server.key : bash -n OK
+ssh-plus : bash -n OK
+Manager manager.py : Python 3.7 AST OK

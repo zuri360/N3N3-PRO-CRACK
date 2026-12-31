@@ -1,0 +1,135 @@
+{
+  "base": "N3N3 v7.26 / Manager v3.75",
+  "release": "N3N3 v7.27 / Manager v3.76",
+  "original_files": 795,
+  "removed_original_files": [],
+  "unchanged_original_files": 766,
+  "changed_files": [
+    "Install/list",
+    "Install/versao",
+    "Modulos/attscript",
+    "Modulos/conexion_manager",
+    "Modulos/menu",
+    "Modulos/n3n3_license_client",
+    "Modulos/n3n3_update_impact_check",
+    "Modulos/n3n3_user_list.py",
+    "Modulos/n3n3_vps_lite",
+    "Modulos/puente",
+    "Modulos/versao",
+    "N3N3-PRO",
+    "Sistema/versao",
+    "VERSION",
+    "attscript",
+    "compile.sh",
+    "menu",
+    "n3n3_update_impact_check",
+    "open.py",
+    "puente",
+    "script/64/Plus",
+    "script/arm64/Plus",
+    "script/install",
+    "server.key",
+    "ssh-plus",
+    "tests/test_v718_user_lists.py",
+    "tests/test_v725_compact_lists.py",
+    "tests/test_v726_general_colors.py",
+    "versao"
+  ],
+  "new_test_file": "tests/test_v727_ssh_password.py",
+  "functional_scope": "Read-only SSH saved-password visibility when optional TOKEN/HWID databases are absent; real read errors still fail closed. No renderer changes.",
+  "other_runtime_changes": "Version references, password-fix module gate and embedded Install/list only",
+  "unverified_counts_preserved": true,
+  "comparisons": {
+    "baseline": "v7.26",
+    "patched": "v7.27",
+    "comparisons": {
+      "online_exact": 96,
+      "token_hwid_exact": 96,
+      "general_complete_exact": 24,
+      "general_restored_key_exact": 72,
+      "header_exact": 4,
+      "summary_exact": 4
+    },
+    "changed_ast_entries": [
+      "Collector.__init__",
+      "Collector.metadata",
+      "Collector.collect"
+    ],
+    "renderers_byte_identical": true,
+    "account_state_and_connections_methods_ast_identical": true,
+    "synthetic_data_only": true,
+    "files_read_only": true
+  },
+  "regression": {
+    "tests": 422,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "passed": true,
+    "seconds": 18.15,
+    "patterns": [
+      "test_v718*.py",
+      "test_v719_installer_dependencies.py",
+      "test_v721*.py",
+      "test_v722*.py",
+      "test_v723*.py",
+      "test_v724*.py",
+      "test_v725*.py",
+      "test_v726*.py",
+      "test_v727*.py"
+    ],
+    "new_specific_tests": 29,
+    "previous_test_updates": [
+      {
+        "file": "tests/test_v725_compact_lists.py",
+        "reason": "La identidad no verificable se prueba con error real de lectura, no ausencia opcional."
+      },
+      {
+        "file": "tests/test_v718_user_lists.py",
+        "reason": "Ausencia opcional ya no exige ocultación global; caso de privacidad conserva evidencia GECOS del HWID."
+      },
+      {
+        "file": "tests/test_v726_general_colors.py",
+        "reason": "El contrato de descarga ahora exige el marcador v7.27, que conserva colores v7.26."
+      }
+    ]
+  },
+  "embedded_lists_sha256": {
+    "open.py": "a031c3d8ddcd3ae38f26dd76b7ed549c6d1caeeb785cc16444215585b5c22c64",
+    "script/64/Plus": "a031c3d8ddcd3ae38f26dd76b7ed549c6d1caeeb785cc16444215585b5c22c64",
+    "script/arm64/Plus": "a031c3d8ddcd3ae38f26dd76b7ed549c6d1caeeb785cc16444215585b5c22c64"
+  },
+  "syntax": [
+    "Install/list: bash -n OK",
+    "Modulos/attscript: bash -n OK",
+    "Modulos/conexion_manager: bash -n OK",
+    "Modulos/menu: bash -n OK",
+    "Modulos/n3n3_license_client: bash -n OK",
+    "Modulos/n3n3_update_impact_check: bash -n OK",
+    "Modulos/n3n3_user_list.py: Python 3.7 AST OK",
+    "Modulos/n3n3_vps_lite: Python 3.7 AST OK",
+    "Modulos/puente: bash -n OK",
+    "N3N3-PRO: bash -n OK",
+    "attscript: bash -n OK",
+    "compile.sh: bash -n OK",
+    "menu: bash -n OK",
+    "n3n3_update_impact_check: bash -n OK",
+    "open.py: bash -n OK",
+    "puente: bash -n OK",
+    "script/64/Plus: bash -n OK",
+    "script/arm64/Plus: bash -n OK",
+    "script/install: bash -n OK",
+    "server.key: bash -n OK",
+    "ssh-plus: bash -n OK",
+    "tests/test_v718_user_lists.py: Python 3.7 AST OK",
+    "tests/test_v725_compact_lists.py: Python 3.7 AST OK",
+    "tests/test_v726_general_colors.py: Python 3.7 AST OK",
+    "tests/test_v727_ssh_password.py: Python 3.7 AST OK",
+    "manager.py: Python 3.7 AST OK; APP_VERSION only"
+  ],
+  "backend_changed": false,
+  "manager_core_change": "APP_VERSION only",
+  "live_vps_installation": false,
+  "github_publication": false,
+  "raw_passwords_in_validation": "Synthetic demo credentials only"
+}

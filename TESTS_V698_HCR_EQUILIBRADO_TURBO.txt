@@ -1,0 +1,16 @@
+N3N3-IA-PRO v6.98 - BHTTP Custom/HCR
+
+OK selector contiene solamente EQUILIBRADO y TURBO.
+OK EQUILIBRADO: plain / 4000 / 5s / 2048 / 32 / 16.
+OK TURBO: plain / 2048 / 3s / 8192 / 1000 / 1000 / stats 15s.
+OK systemd EQUILIBRADO: LimitNOFILE 1048576, sin MemoryMax explícito.
+OK systemd TURBO: LimitNOFILE 65535 y MemoryMax 1G.
+OK Restart=always, StartLimitIntervalSec=0 y auto-start conservados.
+OK valores antiguos RAPIDO/ESTABLE preservados como PERSONALIZADO.
+OK rollback incluye transporte, frame, poll, límites, stats y recursos.
+OK binario hcr-server original conservado por SHA-256.
+OK unidad systemd y sintaxis Bash verificadas en mesa aislada.
+OK N3BHTTP, Proxy Claro, UDPGW, SSH, licencias y TOKEN/HWID sin cambios.
+
+PENDIENTE DE CAMPO: comparar EQUILIBRADO y TURBO en la misma VPS/app durante
+10 minutos y bajo varios usuarios. No se promete una velocidad fija.

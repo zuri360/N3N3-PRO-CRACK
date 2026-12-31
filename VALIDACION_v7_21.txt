@@ -1,0 +1,20 @@
+VALIDACIÓN N3N3 v7.21 / MANAGER v3.70 / BACKEND v5.55
+Fecha: 2026-09-23
+
+Base: N3N3 v7.20 / Manager v3.69.
+Cambios v7.21 (CheckUser, UI, IA y actualización runtime): 99 pruebas OK
+Motor de optimización v7.20 conservado: 77 pruebas OK
+Preservación del instalador: 20 pruebas OK
+Actualizador v7.19 conservado: 48 pruebas OK
+Informe de impacto: 12 pruebas OK
+
+TOTAL: 256 pruebas aisladas aprobadas.
+
+Validación visual: encabezados, colores y bordes revisados a 106 y 40 columnas.
+Cobertura automatizada de UI: 28 a 120 columnas; salida redirigida sin ANSI.
+Compatibilidad sintáctica: Python 3.7 y Bash en los módulos modificados.
+Inventario respecto de v7.20: ningún archivo original faltante.
+Sin ejecución de instaladores, SSH, APT, firewall ni swap sobre una VPS real.
+Pruebas con cuentas, archivos, procesos y servicios simulados.
+Falta comprobar respuestas desde una APK conectada a una VPS real.
+CheckUser App/4G externo fuera del alcance de las cuatro variantes propias.

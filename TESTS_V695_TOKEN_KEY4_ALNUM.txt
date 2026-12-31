@@ -1,0 +1,13 @@
+N3N3-IA-PRO v6.95 — PRUEBAS CLAVE MADRE TOKEN 4-64
+
+- `hola`: ACEPTADA.
+- `A1b2`: ACEPTADA.
+- `abcd`: ACEPTADA.
+- `abc123`: ACEPTADA.
+- `A1B2C3`: ACEPTADA.
+- `0000`: ACEPTADA.
+- `MiClave-26`: ACEPTADA como clave configurada por el operador.
+- 64 caracteres permitidos: ACEPTADA.
+- 3 caracteres, espacios, dos puntos y 65 caracteres: RECHAZADOS.
+- Sintaxis Bash y marcador de impacto: OK.
+- Bot Admin VPS, API TOKEN/HWID, Manager, licencias y Claro: SIN CAMBIOS.

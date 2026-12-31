@@ -1,0 +1,17 @@
+N3N3-IA-PRO v6.86 / Manager v3.23 / N3N3 Claro Proxy v1.5.0
+
+CASO REAL REPRODUCIDO
+- Antes: /usr/local/bin/n3n3-claro-proxy --version = v1.4.0
+- Autoimpacto ejecutado usando paquete local v6.86.
+- Después: /usr/local/bin/n3n3-claro-proxy --version = v1.5.0
+- SHA256 del binario validado antes del reemplazo.
+
+VALIDACIONES
+- Sintaxis Bash: OK.
+- Copias raíz/Modulos sincronizadas: OK.
+- bundle/, n3n3_bundle.zip y server/n3n3_bundle.zip: v6.86.
+- Manager APP_VERSION: v3.23.
+- validate_release.py: TODO OK.
+
+PENDIENTE EXTERNO
+- Prueba final de conexión Frontera contra una VPS real después de aplicar v6.86.

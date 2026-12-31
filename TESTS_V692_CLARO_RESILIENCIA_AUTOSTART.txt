@@ -1,0 +1,16 @@
+N3N3-IA-PRO v6.92 — PRUEBAS CLARO RESILIENTE
+
+- Sintaxis Bash n3n3_claro_menu (3 copias): OK.
+- Sintaxis Bash n3n3_claro_instalador: OK.
+- Sintaxis Bash protocolo_claro: OK.
+- Proxy: Restart=always: OK.
+- UDPGW: Restart=always: OK.
+- StartLimitIntervalSec=0 en ambas unidades: OK.
+- LimitNOFILE=1048576 en ambas unidades: OK.
+- TasksMax=infinity en ambas unidades: OK.
+- systemctl enable para auto-start: OK.
+- reset-failed + reinicio de Proxy y UDPGW: OK.
+- Modo harden conserva enabled/disabled: OK.
+- Configuración existente no se reescribe: OK.
+- Binarios Proxy v1.5.0 y UDPGW v1.0.0 preservados byte por byte: OK.
+

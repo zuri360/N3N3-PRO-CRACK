@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+# NNCORE_RUNTIME_V739 n3n3_whatsapp_ssh_bot
+if [[ "$BASH_SOURCE" != "$0" ]]; then
+  declare -p _NNCORE_LIB_SOURCES 2>/dev/null | grep -q "^declare -[a-zA-Z]*A[a-zA-Z]* " || { echo "[NNCore] Biblioteca fuera del runtime" >&2; return 70; }
+  [[ -v _NNCORE_LIB_SOURCES["n3n3_whatsapp_ssh_bot"] ]] || { echo "[NNCore] Biblioteca fuera del runtime" >&2; return 70; }
+  eval "${_NNCORE_LIB_SOURCES["n3n3_whatsapp_ssh_bot"]}"
+else
+  exec "${_NNCORE_EXE:-/usr/local/bin/n3n3-core}" run "n3n3_whatsapp_ssh_bot" --as "$0" -- "$@"
+fi
+
+# N3N3_WA_MP_CURRENCY_V715 N3N3_WA_APP_ACTIVATION_V716 N3N3_WA_PUBLIC_RESELLER_CATALOG_V717 N3N3_WA_MAIL_V1

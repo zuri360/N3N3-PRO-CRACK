@@ -1,0 +1,24 @@
+N3N3-IA-PRO v6.86 / Manager v3.21 / N3N3-CLARO-PRO v1.4
+Fecha UTC: 2026-08-24
+
+Fallo real observado
+- Frontera: MODE_DOWNLOAD tamaño=10, esperado=11259.
+- Causa: el servidor devolvía el request de 10 bytes sin expandir el response.
+
+Prueba dinámica corregida
+BHTTP_V14_OK
+- modos probe 0, 1, 2, 3 y 4: OK
+- MODE_DOWNLOAD param=11259 devuelve 11259 bytes: OK
+- MODE_UPLOAD param=32768 acepta request de 32768 bytes: OK
+- registro, uploads fuera de orden, batch, ACK y stream SSH: OK
+
+Administración
+- selector acepta índice o puerto real: verificado en código
+- start/stop/restart verifica listener: verificado en código
+- UDPGW ON exige PID real escuchando: verificado en código
+- liberación automática 80/443/7400 al instalar: verificado en código
+- sintaxis Bash de menú e instalador: OK
+- binarios linux amd64/386/arm/arm64: OK
+
+Pendiente
+- Prueba final Frontera Android contra VPS real después de aplicar v6.86.

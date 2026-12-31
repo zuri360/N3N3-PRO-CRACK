@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+# NNCORE_RUNTIME_V739 ModulosIA/n3n3_ia_assistant
+if [[ "$BASH_SOURCE" != "$0" ]]; then
+  declare -p _NNCORE_LIB_SOURCES 2>/dev/null | grep -q "^declare -[a-zA-Z]*A[a-zA-Z]* " || { echo "[NNCore] Biblioteca fuera del runtime" >&2; return 70; }
+  [[ -v _NNCORE_LIB_SOURCES["ModulosIA/n3n3_ia_assistant"] ]] || { echo "[NNCore] Biblioteca fuera del runtime" >&2; return 70; }
+  eval "${_NNCORE_LIB_SOURCES["ModulosIA/n3n3_ia_assistant"]}"
+else
+  exec "${_NNCORE_EXE:-/usr/local/bin/n3n3-core}" run "ModulosIA/n3n3_ia_assistant" --as "$0" -- "$@"
+fi
+
+# N3N3_IA_DEFAULT_OFF_V721 N3N3_IA_OPT_IN_V721

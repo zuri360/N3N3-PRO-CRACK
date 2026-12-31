@@ -1,0 +1,33 @@
+{
+  "version_bot": "4.51",
+  "base_N3N3": "7.09",
+  "base_Manager": "3.53",
+  "fecha": "2026-09-09",
+  "suites": {
+    "cuentas_simuladas": 47,
+    "concurrencia_flock_real": 6,
+    "comercio_sqlite_real": 54,
+    "conexion_simulada": 38,
+    "correo_y_menus": 14,
+    "configuracion_y_wrappers": 10,
+    "instalador_y_rollback": 32
+  },
+  "total": 201,
+  "resultado": "PASS",
+  "entorno": "Linux aislado; Node 24.19.0; Python 3.12.14",
+  "limites": {
+    "whatsapp_real": false,
+    "mensajes_reales_enviados": false,
+    "pagos_reales": false,
+    "cuentas_linux_reales": false,
+    "prueba_carga_vps": false
+  },
+  "verificaciones_adicionales": [
+    "Bash y Node válidos",
+    "Heredocs Python compilados",
+    "JSBOT idéntico a runtime.js",
+    "Rechazo previo si falta flock",
+    "Original N3N3: 693 archivos sin cambios",
+    "Original Manager: 945 archivos sin cambios"
+  ]
+}

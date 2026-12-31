@@ -1,0 +1,18 @@
+N3N3-IA-PRO v6.94 — PRUEBAS BHTTP CUSTOM/HCR
+
+- Binario recibido: ELF 64-bit amd64, estático: OK.
+- SHA-256 original y dos copias distribuidas: IGUALES.
+- Binario cerrado no ejecutado durante la revisión: CONFIRMADO.
+- Parámetros del install.sh trasladados al módulo: OK.
+- Servicio separado n3n3-bhttp-custom.service: OK.
+- Unidad systemd verificada: OK.
+- Restart=always y StartLimitIntervalSec=0: OK.
+- LimitNOFILE=1048576 y TasksMax=infinity: OK.
+- Sin MemoryMax=384M ni límite de 3 reinicios: OK.
+- Puerto ocupado por tercero: se rechaza sin detenerlo: OK.
+- Transporte auto/plain/tls y validación de puerto/frame/poll: OK.
+- Autostart, estado, iniciar, detener, reiniciar, logs y desinstalar: integrados.
+- Control CLR/N3PC detiene también BHTTP Custom: OK.
+- Arquitecturas ARM/386: rechazo preventivo sin cambios: OK.
+- Menús N3N3, IA_N3N3 y MiniScript sincronizados: OK.
+- Prueba funcional real con app HTTP Custom y tráfico: PENDIENTE EN VPS AMD64.

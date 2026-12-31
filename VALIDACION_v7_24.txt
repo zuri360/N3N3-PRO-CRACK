@@ -1,0 +1,21 @@
+N3N3 v7.24 / Manager v3.73 / Backend v5.55
+
+Regresión aislada: 328 pruebas; 0 fallos, 0 errores, 0 omitidas.
+Pruebas nuevas del proveedor Speedtest: 19.
+Tres instaladores Plus idénticos, sintaxis correcta, Install/list embebido sincronizado.
+Único cambio funcional: selección no conflictiva del proveedor Speedtest.
+La lógica de cabecera blanca v7.23, CheckUser, sesiones, limitador, bots y Rufus se conserva.
+Ningún archivo original eliminado. No se cambian dependencias ni se ocultan errores reales.
+
+Prueba real en la VPS (etapa acotada, NO actualización completa):
+- /root/Plus respaldado y corregido.
+- inst_pct devuelve 0 con los paquetes reales ya presentes.
+- APT bloqueado en la prueba; no hubo llamadas a APT.
+- Usuarios y binarios Speedtest iguales por SHA256 antes/después.
+- La versión instalada seguía siendo v7.21; no se marca como actualizada.
+- No se ejecutó reinstalación de paquetes ni reinicios de servicios.
+- No se publicó GitHub ni se actualizó el Manager remoto.
+
+Para corregir las futuras descargas, publicar el contenido de los paquetes completos
+mediante el procedimiento habitual, actualizar el Manager y volver a actualizar N3N3.
+La prueba de la etapa de dependencias no garantiza por sí sola el resto del despliegue.

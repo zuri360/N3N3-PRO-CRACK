@@ -1,0 +1,28 @@
+MESA DE PRUEBAS HCR-SERVER 0.0.3 PATCH 1
+=========================================
+
+Fecha: 2026-08-30
+SHA-256: 68a66ed49750965680315a60ce05260cdbb77c2b86b3a80938844cb4855fa085
+Resultado de aceptación: PASS
+
+Comprobaciones ejecutadas:
+- El binario inicia e informa hcr-server version 0.0.3 - Patch 1.
+- Las opciones listen, target, transport, certificados, frame, poll,
+  max-connections y max-sessions coinciden con la integración N3N3.
+- Modo plain estable con 96 conexiones TCP simultáneas.
+- Modo auto acepta negociación TLS 1.3 y conexión plain en el mismo puerto.
+- SIGTERM produce cierre limpio con código 0.
+- Un puerto ocupado se rechaza sin tocar al proceso propietario.
+- Un transporte inválido se rechaza.
+- Conexiones genéricas que no forman una sesión HCR no abren el SSH interno.
+
+Comprobaciones del módulo:
+- ExecStart coincide con las opciones aceptadas por el binario.
+- Unidad systemd validada con systemd-analyze.
+- Restart=always, StartLimitIntervalSec=0, LimitNOFILE=1048576 y
+  TasksMax=infinity presentes.
+
+Límite de esta mesa:
+El entorno no tiene systemd activo ni un cliente Android HTTP Custom capaz de
+crear una sesión HCR auténtica. Queda pendiente la prueba extremo a extremo en
+una VPS amd64: app HTTP Custom -> HCR -> autenticación SSH -> tráfico real.

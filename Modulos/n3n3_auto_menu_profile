@@ -1,0 +1,12 @@
+# N3N3-1A-PR0 Auto Menu seguro
+# Este archivo debe ser usado en /etc/profile.d/n3n3_auto_menu.sh
+# No ejecutar en comandos remotos ni sesiones sin terminal.
+case "$-" in *i*) _n3n3_interactive=1 ;; *) _n3n3_interactive=0 ;; esac
+if [ "$_n3n3_interactive" = "1" ] && [ -t 0 ] && [ -z "${SSH_ORIGINAL_COMMAND:-}" ] && [ -z "${N3N3_AUTO_MENU_SAFE_RUNNING:-}" ]; then
+  if [ -x /bin/n3n3_auto_menu_safe ]; then
+    /bin/n3n3_auto_menu_safe
+  elif command -v n3n3_auto_menu_safe >/dev/null 2>&1; then
+    n3n3_auto_menu_safe
+  fi
+fi
+unset _n3n3_interactive

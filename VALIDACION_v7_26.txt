@@ -1,0 +1,41 @@
+VALIDACION N3N3 v7.26 / MANAGER v3.75
+Base: N3N3 v7.25 / Manager v3.74.
+Pruebas de regresión ejecutadas: 393. Fallos: 0. Errores: 0. Omitidas: 0.
+Pruebas nuevas específicas del color: 29.
+Comparaciones visuales contra v7.25: 864.
+Lista general: texto, anchos y cantidad de líneas idénticos al quitar ANSI (288 casos).
+Conexiones online: salida byte a byte idéntica, incluido ANSI (288 casos).
+Selección TOKEN/HWID: salida byte a byte idéntica, incluido ANSI (288 casos).
+Casos: vigentes, 2/1/0 días, vencidos, bloqueados, sin fecha, desconocidos, fecha
+respaldo, sesiones desconocidas/excedentes, claves/códigos/alias largos.
+Anchos ensayados: 12, 20, 28, 32, 40, 54, 66, 72, 80, 100, 120, 180.
+Collector y lectura/cálculo de cuentas/sesiones: AST idéntico.
+Otros módulos originales: 765 archivos idénticos byte a byte.
+Sin cambios en tests anteriores. Instaladores: misma lógica Speedtest; cambios
+solo en versión, marcador de módulo y su copia Install/list embebida.
+No se ejecutaron instaladores en un servidor. No hubo publicación GitHub ni
+actualización de VPS/Manager remoto. Las pruebas usan cuentas sintéticas.
+La auditoría de distribución final se entrega aparte después de cerrar los ZIP.
+
+Install/list: bash -n OK
+Modulos/attscript: bash -n OK
+Modulos/conexion_manager: bash -n OK
+Modulos/menu: bash -n OK
+Modulos/n3n3_license_client: bash -n OK
+Modulos/n3n3_update_impact_check: bash -n OK
+Modulos/n3n3_user_list.py: Python 3.7 AST OK
+Modulos/n3n3_vps_lite: Python 3.7 AST OK
+Modulos/puente: bash -n OK
+N3N3-PRO: bash -n OK
+attscript: bash -n OK
+compile.sh: bash -n OK
+menu: bash -n OK
+n3n3_update_impact_check: bash -n OK
+open.py: bash -n OK
+puente: bash -n OK
+script/64/Plus: bash -n OK
+script/arm64/Plus: bash -n OK
+script/install: bash -n OK
+server.key: bash -n OK
+ssh-plus: bash -n OK
+manager.py: Python 3.7 AST OK; APP_VERSION only

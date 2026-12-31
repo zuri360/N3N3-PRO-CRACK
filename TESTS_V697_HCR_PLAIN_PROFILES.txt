@@ -1,0 +1,14 @@
+N3N3-IA-PRO v6.97 - BHTTP Custom/HCR
+
+OK sintaxis Bash de los módulos modificados.
+OK RAPIDO genera: plain / frame 2000 / poll 4s / 2048 / 32 / 16.
+OK EQUILIBRADO genera: plain / frame 4000 / poll 5s / 2048 / 32 / 16.
+OK ESTABLE genera: plain / frame 6000 / poll 6s / 2048 / 32 / 16.
+OK una configuración v6.96 permanece intacta y se clasifica PERSONALIZADO.
+OK rollback incluye transporte, frame, poll y límites.
+OK servicio conserva Restart=always, StartLimitIntervalSec=0 y auto-start.
+OK binario n3n3-hcr-server original conservado por SHA-256.
+OK N3BHTTP, Proxy Claro, UDPGW, SSH, licencias y TOKEN/HWID sin cambios.
+
+PENDIENTE DE CAMPO: navegación sostenida desde la app durante al menos 10
+minutos. Una conexión inicial no demuestra que el ciclo long-poll se mantenga.

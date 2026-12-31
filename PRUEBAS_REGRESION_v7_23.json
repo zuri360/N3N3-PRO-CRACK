@@ -1,0 +1,14 @@
+{
+  "tests": 277,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "passed": true,
+  "new_header_tests": 20,
+  "patterns": [
+    "test_v718*.py",
+    "test_v721*.py",
+    "test_v722*.py",
+    "test_v723*.py"
+  ]
+}

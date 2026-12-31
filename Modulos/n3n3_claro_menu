@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+# NNCORE_RUNTIME_V739 Modulos/n3n3_claro_menu
+if [[ "$BASH_SOURCE" != "$0" ]]; then
+  declare -p _NNCORE_LIB_SOURCES 2>/dev/null | grep -q "^declare -[a-zA-Z]*A[a-zA-Z]* " || { echo "[NNCore] Biblioteca fuera del runtime" >&2; return 70; }
+  [[ -v _NNCORE_LIB_SOURCES["Modulos/n3n3_claro_menu"] ]] || { echo "[NNCore] Biblioteca fuera del runtime" >&2; return 70; }
+  eval "${_NNCORE_LIB_SOURCES["Modulos/n3n3_claro_menu"]}"
+else
+  exec "${_NNCORE_EXE:-/usr/local/bin/n3n3-core}" run "Modulos/n3n3_claro_menu" --as "$0" -- "$@"
+fi
+
+# N3N3_CLARO_ENGINE_MENU_V682 N3N3_CLARO_SYSTEMD_RESILIENCE_V692 N3N3_CLARO_BHTTP_CUSTOM_MENU_V694 N3N3_CLARO_SHARED_RELEASE_V116 N3N3_CLARO_UI_V117 N3N3_CLARO_SCREEN_CLEAN_V118 N3N3_CLARO_GUIDED_V116 N3N3_WATCHDOG_PRESERVE_V745 N3N3_UDP_TUNING_V750

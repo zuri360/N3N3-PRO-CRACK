@@ -1,0 +1,24 @@
+N3N3-IA-PRO v7.06 — comprobaciones realizadas
+Fecha: 2026-09-07
+
+[OK] Sintaxis Bash: criarteste, usuarios_token_hwid, bot_admin_vps, sshmonitor y ddos.
+[OK] Compilación Python: n3n3_security_engine y Bot Admin generado.
+[OK] Usuario TEST valida at/atd antes de useradd.
+[OK] Usuario TEST instala/activa atd y revierte la creación si falla la agenda.
+[OK] Bot Admin usa autodetección para los dos botones HWID.
+[OK] HWID clásico de 32 caracteres de la captura queda dentro del rango válido.
+[OK] HWID largo conserva rango de 33 a 128 caracteres.
+[OK] Online Bot Admin muestra alias + tipo + cuenta TOKEN/HWID.
+[OK] Monitor local muestra alias, cuenta y tipo sin alterar sesiones.
+[OK] Seguridad simple conserva el acceso a todas las opciones avanzadas.
+[OK] Motor explica eventos de cliente y autenticación en pruebas DRY-RUN.
+[OK] Lista separa clientes locales de orígenes externos.
+[OK] No existe eliminación automática de usuarios en el motor.
+[OK] Límites preservados: CPU 5 %, RAM 96 MB, 20 s y timer 45 s.
+[OK] Regresión Seguridad IA v7.02: 9/9.
+[OK] Regresión menú Seguridad v7.03.
+[OK] Regresión Bot Admin multiadmin v7.04.
+[OK] Regresión menú compacto v7.05.
+[OK] Regresión usuarios/seguridad v7.06.
+
+Las pruebas aisladas no modifican usuarios, firewall, systemd ni la VPS real.

@@ -1,0 +1,15 @@
+N3N3-IA-PRO v6.96 - BHTTP Custom
+
+OK bash -n del módulo.
+OK tres copias del módulo idénticas.
+OK perfil COMPATIBLE conserva 6144/2048/32/16.
+OK perfil EQUILIBRADO genera 16384/4096/64/32.
+OK perfil RAPIDO genera 16384/8192/128/64.
+OK límite real del binario: frame 16384 aceptado; 16385 rechazado.
+OK binario real EQUILIBRADO estable con 192 sockets TCP simultáneos.
+OK binario real RAPIDO estable con 384 sockets TCP simultáneos.
+OK cierre limpio del proceso en ambas pruebas.
+OK no se modificaron los binarios HCR, Proxy Claro ni UDP Gateway.
+
+Pendiente de entorno real: medir Mbps y estabilidad con la aplicación HTTP
+Custom, el operador y una VPS productiva. No se afirma una cifra de velocidad.

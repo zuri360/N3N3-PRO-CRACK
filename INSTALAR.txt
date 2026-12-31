@@ -1,0 +1,10 @@
+PARCHE N3N3-IA-PRO v6.98 -> v6.99
+
+1. Copia el ZIP en /root y descomprimelo.
+2. Entra en la carpeta n3n3_v6_99_patch.
+3. Ejecuta como root:
+
+   bash update_n3n3_v699.sh
+
+El parche conserva puertos, licencias, usuarios y la configuracion HCR activa.
+Luego puedes elegir OPTIMIZADO o TURBO desde el menu de BHTTP CUSTOM.

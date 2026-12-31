@@ -1,0 +1,23 @@
+# V-5.19 - WEB REMOTE CONTROL PRO + SSL
+
+- Mejora WEB REMOTE CONTROL dentro de [21] BOT/S INTEGRACION.
+- Panel web PRO protegido con usuario/clave.
+- Desde Chrome permite:
+  - ver estado VPS,
+  - ver servicios y puertos,
+  - ver tráfico,
+  - revisar bots, CheckUser, banner y actualizador,
+  - crear usuarios SSH,
+  - crear usuarios por gigas,
+  - listar usuarios,
+  - cambiar claves,
+  - eliminar usuarios.
+- Agrega configuración editable para dominio y SSL HTTPS:
+  - Dominio,
+  - Email Let's Encrypt,
+  - Nginx reverse proxy,
+  - Certbot,
+  - link HTTPS.
+- Permite configurar SSL desde el menú VPS y desde la propia web autenticada.
+- Auto Fix WebSocket agrega salida --status para no colgar consultas desde el panel web.
+- No se tocaron usuarios existentes, backups, HWID/TOKEN, CheckUser, tráfico, Mini Banner, redirección existente, UFW ni iptables.

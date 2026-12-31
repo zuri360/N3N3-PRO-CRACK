@@ -1,0 +1,15 @@
+N3N3-IA-PRO v6.88 — PUERTOS DE SERVICIO / INSTALADOR CLARO
+
+RESULTADO: TODO OK
+
+- Sintaxis Bash de módulos modificados: OK.
+- TCP 22/80/7300/7400 visibles en prueba simulada: OK.
+- UDP fijo visible: OK.
+- UDP temporales badvpn-udpgw ocultos: OK.
+- Conteo de sockets omitidos: OK.
+- Duplicados exactos omitidos: OK.
+- Corrección de variable p bajo set -u: OK.
+- Marcadores de autoimpacto v6.88: OK.
+- Versiones raíz/Modulos/Install/Sistema: v6.88.
+
+La consulta no modifica ni reinicia ningún servicio.

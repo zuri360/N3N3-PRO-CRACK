@@ -1,0 +1,11 @@
+N3N3-IA-PRO v6.90 — PRUEBAS OPCIÓN [15]
+
+- Sintaxis Bash de Modulos/optimizar_vps: OK.
+- Salida ss TCP Debian/Ubuntu: OK.
+- Salida ss UDP Debian/Ubuntu: OK.
+- IPv4 e IPv6: OK.
+- Puertos simulados 22, 80, 7300, 7400 y UDP 53 visibles: OK.
+- UDP temporales badvpn-udpgw 43873 y 51053 ocultos: OK.
+- Conteo de sockets temporales ocultos: OK.
+- Respaldo netstat cuando ss no devuelve filas: OK.
+- Servicios modificados o reiniciados: NO.

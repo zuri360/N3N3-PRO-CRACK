@@ -1,0 +1,14 @@
+N3N3-IA-PRO v7.05 — RESULTADO MENÚ CONFIGURACIONES COMPACTO
+
+[OK] menu y Modulos/menu son idénticos.
+[OK] [00] SALIR DEL MENU comparte fila con [24] SEG IA / ANTI-ATAQUE.
+[OK] desapareció la fila vacía inferior en la vista normal.
+[OK] [23] AUTORIZAR VENTAS conserva su aparición condicional.
+[OK] [00], [23] y [24] conservan exactamente sus acciones.
+[OK] sintaxis Bash del menú.
+[OK] Bot Admin VPS multiadministrador continúa operativo.
+[OK] pruebas anteriores de Seguridad IA: 9/9.
+
+Prueba automatizada: tests/test_v705_config_menu_compact.py
+Resultado esperado: V705_CONFIG_MENU_COMPACT_OK
+

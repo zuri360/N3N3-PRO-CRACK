@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+# NNCORE_RUNTIME_V739 Modulos/optimizar_vps
+if [[ "$BASH_SOURCE" != "$0" ]]; then
+  declare -p _NNCORE_LIB_SOURCES 2>/dev/null | grep -q "^declare -[a-zA-Z]*A[a-zA-Z]* " || { echo "[NNCore] Biblioteca fuera del runtime" >&2; return 70; }
+  [[ -v _NNCORE_LIB_SOURCES["Modulos/optimizar_vps"] ]] || { echo "[NNCore] Biblioteca fuera del runtime" >&2; return 70; }
+  eval "${_NNCORE_LIB_SOURCES["Modulos/optimizar_vps"]}"
+else
+  exec "${_NNCORE_EXE:-/usr/local/bin/n3n3-core}" run "Modulos/optimizar_vps" --as "$0" -- "$@"
+fi
+
+# N3N3_PORTS_SS_COLUMNS_FIX_V690 N3N3_VPS_LITE_OPTIMIZER_V720 N3N3_TCP_PROFILES_MENU_V746 N3N3_BBR_MENU_V747 N3N3_SAFE_DISK_MENU_V728

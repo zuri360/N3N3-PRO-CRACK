@@ -1,0 +1,14 @@
+N3N3-1A-PR0 — PRUEBAS v6.53
+
+[OK] Cambio funcional limitado a la detección y visualización del puerto CheckUser en Modo de Conexión.
+[OK] menu y Modulos/menu permanecen idénticos.
+[OK] modo_conexion y Modulos/modo_conexion permanecen idénticos.
+[OK] bash -n correcto en los cuatro archivos modificados.
+[OK] Detecta la configuración real de App Personalizada, Dominio-Panel y PanelWEB2 Compatible.
+[OK] Detecta sockets por PID aunque ss muestre el proceso como python3.
+[OK] Incluye respaldo para CheckUser 4G y GLTunnel.
+[OK] Solo muestra puertos que están escuchando realmente.
+[OK] Prueba simulada con puertos 2052 y 8443: PORT: 2052,8443.
+[OK] Prueba simulada sin listener: PORT: --.
+[OK] No se modificó la instalación, activación, endpoints ni funcionamiento de CheckUser.
+[OK] No se modificaron usuarios, bots, pagos, seguridad ni otros servicios.
